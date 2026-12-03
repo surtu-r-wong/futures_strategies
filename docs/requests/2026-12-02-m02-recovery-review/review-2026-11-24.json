@@ -1,0 +1,581 @@
+{
+  "trade_date": "2026-11-24",
+  "signal_date": "2026-11-23",
+  "reviewed_at": "2026-12-03T11:00:50.580342+08:00",
+  "natural_window_status": "OPEN",
+  "first_missing_input": "exchange_data.futures_settle_param DCE 2026-11-23 at morning snapshot",
+  "source_store": "/home/elfbob/jobs/m02-futures-v2/state-shadow/account.sqlite",
+  "morning_precheck": "/home/elfbob/jobs/m02-futures-v2/targets/2026-11-24/precheck.json",
+  "morning_precheck_sha256": "7479d4fbdad0f4a49485159f53f4f4dfd905b0f26869e8bf3915cf9ed358974e",
+  "target_manifest": "/home/elfbob/jobs/m02-futures-v2/targets/2026-11-24/manifest.json",
+  "target_manifest_sha256": "e47df64946bbb89e50de02c36d1f6a869c91d1911e20dfabb18d91f9e1758eb7",
+  "target_csv_sha256": "4318e538b2ec6bb3ef01cd09e9d56966bfa627e052b884449564b167ebf9a5e2",
+  "natural_verdict": "/home/elfbob/jobs/m02-futures-v2/state-shadow/verdicts/2026-11-24.json",
+  "natural_verdict_sha256": "053752be09a1fc0f7faa4fb0dd45a56260ef49051139398d8da0e177070c2467",
+  "independent": "/home/elfbob/jobs/m02-acceptance/futures-v2-shadow-2026-11-24.json",
+  "independent_sha256": "aa419380b9d0338af578b2d4dc479675a983f56bec159f865305fbd38675e922",
+  "independent_checks_passed": 12,
+  "natural_nightly": "PASS",
+  "natural_alert_count": 1,
+  "natural_independent": "PASS",
+  "numbers": {
+    "ledger": 2,
+    "unit_nav": 0.9904746665078,
+    "daily_return": -0.009360685265032975,
+    "nav": 99047466.65078,
+    "fees": 24972.94816,
+    "positions": 68,
+    "target_status": "valid",
+    "untradable": {}
+  },
+  "morning_target_available_at": "2026-11-24T08:30:38.813802+08:00",
+  "precheck_ok": false,
+  "morning_held": [],
+  "nonzero_targets": 68,
+  "morning_queries": [
+    {
+      "sql": "SELECT exchange, trade_date, upper(contract_id) AS contract_id, product_id, product_name, open_fee, offset_fee, short_open_fee, short_offset_fee, fee_style, fee_scale, spec_buy_rate, spec_sell_rate, source_url, source_sha256, fetched_at FROM exchange_data.futures_settle_param WHERE trade_date = %(day)s AND exchange = ANY(%(exchanges)s)",
+      "params": {
+        "day": "2026-11-23",
+        "exchanges": [
+          "CZCE",
+          "DCE",
+          "GFEX",
+          "INE",
+          "SHFE"
+        ]
+      },
+      "observed_at": "2026-11-24T08:30:38.773567+08:00",
+      "rows": 596
+    },
+    {
+      "sql": "SELECT \"交易所代码\" AS exchange, \"交易日期\" AS trade_date, upper(\"合约代码\") AS contract_id, \"合约乘数\" AS multiplier, \"最后日期\" AS last_date, \"涨停价\" AS limit_up, \"跌停价\" AS limit_down FROM public.futures_contract_info WHERE \"交易日期\" = %(day)s AND \"交易所代码\" = ANY(%(exchanges)s)",
+      "params": {
+        "day": "2026-11-23",
+        "exchanges": [
+          "CZCE",
+          "DCE",
+          "GFEX",
+          "INE",
+          "SHFE"
+        ]
+      },
+      "observed_at": "2026-11-24T08:30:38.790930+08:00",
+      "rows": 4510
+    }
+  ],
+  "review_settlement_rows_by_exchange": {
+    "CZCE": 247,
+    "DCE": 250,
+    "GFEX": 48,
+    "INE": 63,
+    "SHFE": 238
+  },
+  "review_contract_info_rows_by_exchange": {
+    "CZCE": 1884,
+    "DCE": 1526,
+    "SHFE": 756,
+    "INE": 188,
+    "GFEX": 156
+  },
+  "frozen_reference_revision": 1,
+  "frozen_reference_recorded_at": "2026-11-23T21:10:02.548151+08:00",
+  "source_ref_for_held": "exchange_data.futures_settle_param DCE/A2701 2026-11-20; http://www.dce.com.cn/dcereport/publicweb/tradepara/futAndOptSettle; sha256=c90f0fc4c4fb75ac2ee25fa237abaf13cff52060fba85c1dc62324aeb6d96823; fetched_at=2026-11-21T07:18:03.531444+08:00; unit: exchange_data declared fee_scale=YUAN_PER_LOT",
+  "new_contracts": [
+    "EC2701.INE"
+  ],
+  "summary": {
+    "contracts": 19,
+    "prior_held": 19,
+    "end_held": 19,
+    "traded_contracts": 16,
+    "trade_legs": 16,
+    "unchanged_lots": 3,
+    "tradable": 19,
+    "total_abs_lots_traded": 131.0,
+    "later_derived": 19
+  },
+  "contracts": [
+    {
+      "contract": "A2701.DCE",
+      "target_weight": -0.03532770151143932,
+      "signed_lots_before": -63.0,
+      "signed_lots_after": -70.0,
+      "trades": [
+        {
+          "action": "open",
+          "quantity_change": -7.0,
+          "rule_sha256": "4e143193588222d1f881bd3324c0a73e3b7937374356a1d11f27090d1f5ee703"
+        }
+      ],
+      "tradable": true,
+      "execution_open": 5014.0,
+      "frozen_rule_id": "exchange-20261120-DCE-A2701",
+      "frozen_rule_sha256": "4e143193588222d1f881bd3324c0a73e3b7937374356a1d11f27090d1f5ee703",
+      "frozen_valid_from": "2026-11-23",
+      "settle_fetched_at": "2026-11-24T17:40:43.918058+08:00",
+      "current_settle_source_sha256": "26b7b71735dffa9a256592692b3873f85ad4bf3e4437e60432c4fa7605823df3",
+      "contract_info": {
+        "created_at": "2026-11-23T19:47:47.211527+08:00",
+        "updated_at": "2026-11-23T19:47:47.211527+08:00"
+      }
+    },
+    {
+      "contract": "B2701.DCE",
+      "target_weight": -0.0620621783309069,
+      "signed_lots_before": -164.0,
+      "signed_lots_after": -161.0,
+      "trades": [
+        {
+          "action": "close",
+          "quantity_change": 3.0,
+          "rule_sha256": "282bb790b0d2b959753a99f900d11b871c4f81ed6b20af4236511184805dbae0"
+        }
+      ],
+      "tradable": true,
+      "execution_open": 3822.0,
+      "frozen_rule_id": "exchange-20261120-DCE-B2701",
+      "frozen_rule_sha256": "282bb790b0d2b959753a99f900d11b871c4f81ed6b20af4236511184805dbae0",
+      "frozen_valid_from": "2026-11-23",
+      "settle_fetched_at": "2026-11-24T17:40:43.918058+08:00",
+      "current_settle_source_sha256": "26b7b71735dffa9a256592692b3873f85ad4bf3e4437e60432c4fa7605823df3",
+      "contract_info": {
+        "created_at": "2026-11-23T19:47:47.211527+08:00",
+        "updated_at": "2026-11-23T19:47:47.211527+08:00"
+      }
+    },
+    {
+      "contract": "BZ2701.DCE",
+      "target_weight": 0.027689279563020006,
+      "signed_lots_before": 13.0,
+      "signed_lots_after": 13.0,
+      "trades": [],
+      "tradable": true,
+      "execution_open": 6876.0,
+      "frozen_rule_id": "exchange-20261120-DCE-BZ2701",
+      "frozen_rule_sha256": "4f70ba190eac9b115c970dc1f01937605f983ea89cc505dfb8995f5d097d32a4",
+      "frozen_valid_from": "2026-11-23",
+      "settle_fetched_at": "2026-11-24T17:40:43.918058+08:00",
+      "current_settle_source_sha256": "26b7b71735dffa9a256592692b3873f85ad4bf3e4437e60432c4fa7605823df3",
+      "contract_info": {
+        "created_at": "2026-11-23T19:47:47.211527+08:00",
+        "updated_at": "2026-11-23T19:47:47.211527+08:00"
+      }
+    },
+    {
+      "contract": "C2701.DCE",
+      "target_weight": -0.03341809602433449,
+      "signed_lots_before": -173.0,
+      "signed_lots_after": -153.0,
+      "trades": [
+        {
+          "action": "close",
+          "quantity_change": 20.0,
+          "rule_sha256": "b093c49d5be4b542d149a7768d295164b36479bfd5d49239c1691947c73c1495"
+        }
+      ],
+      "tradable": true,
+      "execution_open": 2155.0,
+      "frozen_rule_id": "exchange-20261120-DCE-C2701",
+      "frozen_rule_sha256": "b093c49d5be4b542d149a7768d295164b36479bfd5d49239c1691947c73c1495",
+      "frozen_valid_from": "2026-11-23",
+      "settle_fetched_at": "2026-11-24T17:40:43.918058+08:00",
+      "current_settle_source_sha256": "26b7b71735dffa9a256592692b3873f85ad4bf3e4437e60432c4fa7605823df3",
+      "contract_info": {
+        "created_at": "2026-11-23T19:47:47.211527+08:00",
+        "updated_at": "2026-11-23T19:47:47.211527+08:00"
+      }
+    },
+    {
+      "contract": "CS2701.DCE",
+      "target_weight": -0.056333361869592424,
+      "signed_lots_before": -233.0,
+      "signed_lots_after": -231.0,
+      "trades": [
+        {
+          "action": "close",
+          "quantity_change": 2.0,
+          "rule_sha256": "ce02cac0efc139ab7f24c203a979fecb38bf94d175625f87bf91d6e2b09a7c00"
+        }
+      ],
+      "tradable": true,
+      "execution_open": 2416.0,
+      "frozen_rule_id": "exchange-20261120-DCE-CS2701",
+      "frozen_rule_sha256": "ce02cac0efc139ab7f24c203a979fecb38bf94d175625f87bf91d6e2b09a7c00",
+      "frozen_valid_from": "2026-11-23",
+      "settle_fetched_at": "2026-11-24T17:40:43.918058+08:00",
+      "current_settle_source_sha256": "26b7b71735dffa9a256592692b3873f85ad4bf3e4437e60432c4fa7605823df3",
+      "contract_info": {
+        "created_at": "2026-11-23T19:47:47.211527+08:00",
+        "updated_at": "2026-11-23T19:47:47.211527+08:00"
+      }
+    },
+    {
+      "contract": "EB2701.DCE",
+      "target_weight": -0.002864408230657242,
+      "signed_lots_before": -11.0,
+      "signed_lots_after": -7.0,
+      "trades": [
+        {
+          "action": "close",
+          "quantity_change": 4.0,
+          "rule_sha256": "beec1239742481b3b6229f9ea96e965e1eb38eb263dc9f9342144699fb79ebed"
+        }
+      ],
+      "tradable": true,
+      "execution_open": 8098.0,
+      "frozen_rule_id": "exchange-20261120-DCE-EB2701",
+      "frozen_rule_sha256": "beec1239742481b3b6229f9ea96e965e1eb38eb263dc9f9342144699fb79ebed",
+      "frozen_valid_from": "2026-11-23",
+      "settle_fetched_at": "2026-11-24T17:40:43.918058+08:00",
+      "current_settle_source_sha256": "26b7b71735dffa9a256592692b3873f85ad4bf3e4437e60432c4fa7605823df3",
+      "contract_info": {
+        "created_at": "2026-11-23T19:47:47.211527+08:00",
+        "updated_at": "2026-11-23T19:47:47.211527+08:00"
+      }
+    },
+    {
+      "contract": "EG2701.DCE",
+      "target_weight": 0.056333361869592424,
+      "signed_lots_before": 117.0,
+      "signed_lots_after": 116.0,
+      "trades": [
+        {
+          "action": "close",
+          "quantity_change": -1.0,
+          "rule_sha256": "c61fe227ae7d8f1dc325bd50ba83047b90bef59c8cac6f4a67ebd5b91be8f116"
+        }
+      ],
+      "tradable": true,
+      "execution_open": 4786.0,
+      "frozen_rule_id": "exchange-20261120-DCE-EG2701",
+      "frozen_rule_sha256": "c61fe227ae7d8f1dc325bd50ba83047b90bef59c8cac6f4a67ebd5b91be8f116",
+      "frozen_valid_from": "2026-11-23",
+      "settle_fetched_at": "2026-11-24T17:40:43.918058+08:00",
+      "current_settle_source_sha256": "26b7b71735dffa9a256592692b3873f85ad4bf3e4437e60432c4fa7605823df3",
+      "contract_info": {
+        "created_at": "2026-11-23T19:47:47.211527+08:00",
+        "updated_at": "2026-11-23T19:47:47.211527+08:00"
+      }
+    },
+    {
+      "contract": "I2701.DCE",
+      "target_weight": 0.01241243566618138,
+      "signed_lots_before": 19.0,
+      "signed_lots_after": 19.0,
+      "trades": [],
+      "tradable": true,
+      "execution_open": 658.5,
+      "frozen_rule_id": "exchange-20261120-DCE-I2701",
+      "frozen_rule_sha256": "d339f8738e4b2a7e1c02a4be7e7df7320cae3c0684b171c9ac8587329b2106a6",
+      "frozen_valid_from": "2026-11-23",
+      "settle_fetched_at": "2026-11-24T17:40:43.918058+08:00",
+      "current_settle_source_sha256": "26b7b71735dffa9a256592692b3873f85ad4bf3e4437e60432c4fa7605823df3",
+      "contract_info": {
+        "created_at": "2026-11-23T19:47:47.211527+08:00",
+        "updated_at": "2026-11-23T19:47:47.211527+08:00"
+      }
+    },
+    {
+      "contract": "J2701.DCE",
+      "target_weight": 0.054423756382487594,
+      "signed_lots_before": 28.0,
+      "signed_lots_after": 27.0,
+      "trades": [
+        {
+          "action": "close",
+          "quantity_change": -1.0,
+          "rule_sha256": "c638ea9f8ca69b23614cb47c6a1eea382bb4a6e6e9dc9f13273ac6137304b761"
+        }
+      ],
+      "tradable": true,
+      "execution_open": 1963.5,
+      "frozen_rule_id": "exchange-20261120-DCE-J2701",
+      "frozen_rule_sha256": "c638ea9f8ca69b23614cb47c6a1eea382bb4a6e6e9dc9f13273ac6137304b761",
+      "frozen_valid_from": "2026-11-23",
+      "settle_fetched_at": "2026-11-24T17:40:43.918058+08:00",
+      "current_settle_source_sha256": "26b7b71735dffa9a256592692b3873f85ad4bf3e4437e60432c4fa7605823df3",
+      "contract_info": {
+        "created_at": "2026-11-23T19:47:47.211527+08:00",
+        "updated_at": "2026-11-23T19:47:47.211527+08:00"
+      }
+    },
+    {
+      "contract": "JD2701.DCE",
+      "target_weight": 0.05060454540827794,
+      "signed_lots_before": 168.0,
+      "signed_lots_after": 157.0,
+      "trades": [
+        {
+          "action": "close",
+          "quantity_change": -11.0,
+          "rule_sha256": "04a1f3899bdfbec63814cae0493d6f933cb720e66668dcb36ed8f59a7fab6e8f"
+        }
+      ],
+      "tradable": true,
+      "execution_open": 3186.0,
+      "frozen_rule_id": "exchange-20261120-DCE-JD2701",
+      "frozen_rule_sha256": "04a1f3899bdfbec63814cae0493d6f933cb720e66668dcb36ed8f59a7fab6e8f",
+      "frozen_valid_from": "2026-11-23",
+      "settle_fetched_at": "2026-11-24T17:40:43.918058+08:00",
+      "current_settle_source_sha256": "26b7b71735dffa9a256592692b3873f85ad4bf3e4437e60432c4fa7605823df3",
+      "contract_info": {
+        "created_at": "2026-11-23T19:47:47.211527+08:00",
+        "updated_at": "2026-11-23T19:47:47.211527+08:00"
+      }
+    },
+    {
+      "contract": "JM2701.DCE",
+      "target_weight": 0.0620621783309069,
+      "signed_lots_before": 72.0,
+      "signed_lots_after": 72.0,
+      "trades": [],
+      "tradable": true,
+      "execution_open": 1414.5,
+      "frozen_rule_id": "exchange-20261120-DCE-JM2701",
+      "frozen_rule_sha256": "f9d0dc9674ce4a06af7830b4f96d8c57e4da1f6ef5492e23e5795fa5bea0cef6",
+      "frozen_valid_from": "2026-11-23",
+      "settle_fetched_at": "2026-11-24T17:40:43.918058+08:00",
+      "current_settle_source_sha256": "26b7b71735dffa9a256592692b3873f85ad4bf3e4437e60432c4fa7605823df3",
+      "contract_info": {
+        "created_at": "2026-11-23T19:47:47.211527+08:00",
+        "updated_at": "2026-11-23T19:47:47.211527+08:00"
+      }
+    },
+    {
+      "contract": "L2701.DCE",
+      "target_weight": 0.044875728946963456,
+      "signed_lots_before": 110.0,
+      "signed_lots_after": 114.0,
+      "trades": [
+        {
+          "action": "open",
+          "quantity_change": 4.0,
+          "rule_sha256": "fbe10981d51eb47f988f5af9d72d3ab667bdecad2fcc5df02d1d8a5f3369ff9b"
+        }
+      ],
+      "tradable": true,
+      "execution_open": 7801.0,
+      "frozen_rule_id": "exchange-20261120-DCE-L2701",
+      "frozen_rule_sha256": "fbe10981d51eb47f988f5af9d72d3ab667bdecad2fcc5df02d1d8a5f3369ff9b",
+      "frozen_valid_from": "2026-11-23",
+      "settle_fetched_at": "2026-11-24T17:40:43.918058+08:00",
+      "current_settle_source_sha256": "26b7b71735dffa9a256592692b3873f85ad4bf3e4437e60432c4fa7605823df3",
+      "contract_info": {
+        "created_at": "2026-11-23T19:47:47.211527+08:00",
+        "updated_at": "2026-11-23T19:47:47.211527+08:00"
+      }
+    },
+    {
+      "contract": "LH2703.DCE",
+      "target_weight": -0.042966123459858625,
+      "signed_lots_before": -20.0,
+      "signed_lots_after": -28.0,
+      "trades": [
+        {
+          "action": "open",
+          "quantity_change": -8.0,
+          "rule_sha256": "5ff817d7db16d630b692c657231696e140f5c90a97fba353ec6cccaa61dc9dd5"
+        }
+      ],
+      "tradable": true,
+      "execution_open": 9580.0,
+      "frozen_rule_id": "exchange-20261120-DCE-LH2703",
+      "frozen_rule_sha256": "5ff817d7db16d630b692c657231696e140f5c90a97fba353ec6cccaa61dc9dd5",
+      "frozen_valid_from": "2026-11-23",
+      "settle_fetched_at": "2026-11-24T17:40:43.918058+08:00",
+      "current_settle_source_sha256": "26b7b71735dffa9a256592692b3873f85ad4bf3e4437e60432c4fa7605823df3",
+      "contract_info": {
+        "created_at": "2026-11-23T19:47:47.211527+08:00",
+        "updated_at": "2026-11-23T19:47:47.211527+08:00"
+      }
+    },
+    {
+      "contract": "M2701.DCE",
+      "target_weight": -0.041056517972753795,
+      "signed_lots_before": -151.0,
+      "signed_lots_after": -130.0,
+      "trades": [
+        {
+          "action": "close",
+          "quantity_change": 21.0,
+          "rule_sha256": "6eb8e12a408c87f09369f7814f14f8e5d2cea2457990910ffbf1f48d2cd5ebd1"
+        }
+      ],
+      "tradable": true,
+      "execution_open": 3134.0,
+      "frozen_rule_id": "exchange-20261120-DCE-M2701",
+      "frozen_rule_sha256": "6eb8e12a408c87f09369f7814f14f8e5d2cea2457990910ffbf1f48d2cd5ebd1",
+      "frozen_valid_from": "2026-11-23",
+      "settle_fetched_at": "2026-11-24T17:40:43.918058+08:00",
+      "current_settle_source_sha256": "26b7b71735dffa9a256592692b3873f85ad4bf3e4437e60432c4fa7605823df3",
+      "contract_info": {
+        "created_at": "2026-11-23T19:47:47.211527+08:00",
+        "updated_at": "2026-11-23T19:47:47.211527+08:00"
+      }
+    },
+    {
+      "contract": "P2701.DCE",
+      "target_weight": -0.06397178381801173,
+      "signed_lots_before": -77.0,
+      "signed_lots_after": -78.0,
+      "trades": [
+        {
+          "action": "open",
+          "quantity_change": -1.0,
+          "rule_sha256": "104cd4efe7b016380908ea383d471b7d7102a27fded72cdb1b12904f623f44ad"
+        }
+      ],
+      "tradable": true,
+      "execution_open": 8156.0,
+      "frozen_rule_id": "exchange-20261120-DCE-P2701",
+      "frozen_rule_sha256": "104cd4efe7b016380908ea383d471b7d7102a27fded72cdb1b12904f623f44ad",
+      "frozen_valid_from": "2026-11-23",
+      "settle_fetched_at": "2026-11-24T17:40:43.918058+08:00",
+      "current_settle_source_sha256": "26b7b71735dffa9a256592692b3873f85ad4bf3e4437e60432c4fa7605823df3",
+      "contract_info": {
+        "created_at": "2026-11-23T19:47:47.211527+08:00",
+        "updated_at": "2026-11-23T19:47:47.211527+08:00"
+      }
+    },
+    {
+      "contract": "PG2701.DCE",
+      "target_weight": -0.03150849053722966,
+      "signed_lots_before": -32.0,
+      "signed_lots_after": -29.0,
+      "trades": [
+        {
+          "action": "close",
+          "quantity_change": 3.0,
+          "rule_sha256": "ed389163c6cf7a4d3b512a6754a9959b90eb02304bb5a323120372def233e44f"
+        }
+      ],
+      "tradable": true,
+      "execution_open": 5285.0,
+      "frozen_rule_id": "exchange-20261120-DCE-PG2701",
+      "frozen_rule_sha256": "ed389163c6cf7a4d3b512a6754a9959b90eb02304bb5a323120372def233e44f",
+      "frozen_valid_from": "2026-11-23",
+      "settle_fetched_at": "2026-11-24T17:40:43.918058+08:00",
+      "current_settle_source_sha256": "26b7b71735dffa9a256592692b3873f85ad4bf3e4437e60432c4fa7605823df3",
+      "contract_info": {
+        "created_at": "2026-11-23T19:47:47.211527+08:00",
+        "updated_at": "2026-11-23T19:47:47.211527+08:00"
+      }
+    },
+    {
+      "contract": "PP2701.DCE",
+      "target_weight": 0.052514150895382763,
+      "signed_lots_before": 114.0,
+      "signed_lots_after": 122.0,
+      "trades": [
+        {
+          "action": "open",
+          "quantity_change": 8.0,
+          "rule_sha256": "f4c03a3707eaa6f92b2ee48cdd2ec9aed24ba8ac2efdd2e566ab73257255397a"
+        }
+      ],
+      "tradable": true,
+      "execution_open": 8494.0,
+      "frozen_rule_id": "exchange-20261120-DCE-PP2701",
+      "frozen_rule_sha256": "f4c03a3707eaa6f92b2ee48cdd2ec9aed24ba8ac2efdd2e566ab73257255397a",
+      "frozen_valid_from": "2026-11-23",
+      "settle_fetched_at": "2026-11-24T17:40:43.918058+08:00",
+      "current_settle_source_sha256": "26b7b71735dffa9a256592692b3873f85ad4bf3e4437e60432c4fa7605823df3",
+      "contract_info": {
+        "created_at": "2026-11-23T19:47:47.211527+08:00",
+        "updated_at": "2026-11-23T19:47:47.211527+08:00"
+      }
+    },
+    {
+      "contract": "V2701.DCE",
+      "target_weight": -0.02005085761460069,
+      "signed_lots_before": -116.0,
+      "signed_lots_after": -83.0,
+      "trades": [
+        {
+          "action": "close",
+          "quantity_change": 33.0,
+          "rule_sha256": "e53393791330372fc56330f5a7ee155a4974eb0bdfc01038025767ec5727a56f"
+        }
+      ],
+      "tradable": true,
+      "execution_open": 4788.0,
+      "frozen_rule_id": "exchange-20261120-DCE-V2701",
+      "frozen_rule_sha256": "e53393791330372fc56330f5a7ee155a4974eb0bdfc01038025767ec5727a56f",
+      "frozen_valid_from": "2026-11-23",
+      "settle_fetched_at": "2026-11-24T17:40:43.918058+08:00",
+      "current_settle_source_sha256": "26b7b71735dffa9a256592692b3873f85ad4bf3e4437e60432c4fa7605823df3",
+      "contract_info": {
+        "created_at": "2026-11-23T19:47:47.211527+08:00",
+        "updated_at": "2026-11-23T19:47:47.211527+08:00"
+      }
+    },
+    {
+      "contract": "Y2701.DCE",
+      "target_weight": -0.02387006858881035,
+      "signed_lots_before": -24.0,
+      "signed_lots_after": -28.0,
+      "trades": [
+        {
+          "action": "open",
+          "quantity_change": -4.0,
+          "rule_sha256": "236b7f32232f57a12480700a8a25182f632bf504e4a76b12deb00282e8af760d"
+        }
+      ],
+      "tradable": true,
+      "execution_open": 8446.0,
+      "frozen_rule_id": "exchange-20261120-DCE-Y2701",
+      "frozen_rule_sha256": "236b7f32232f57a12480700a8a25182f632bf504e4a76b12deb00282e8af760d",
+      "frozen_valid_from": "2026-11-23",
+      "settle_fetched_at": "2026-11-24T17:40:43.918058+08:00",
+      "current_settle_source_sha256": "26b7b71735dffa9a256592692b3873f85ad4bf3e4437e60432c4fa7605823df3",
+      "contract_info": {
+        "created_at": "2026-11-23T19:47:47.211527+08:00",
+        "updated_at": "2026-11-23T19:47:47.211527+08:00"
+      }
+    }
+  ],
+  "natural_result": "PASS with one spec_missing alert; zero-alert gate OPEN",
+  "source_collection": {
+    "host": "WSL2",
+    "log": "/home/ghls/dbm-exchange-settle/logs/daily-202611.log",
+    "log_sha256": "b3235633aa10f2f3cf26ca05ea6a48b64cc1d03ba3d5c79aa8f91f24f22e6864",
+    "runs": [
+      {
+        "start_header": "=== 结算参数日更 | 2026-11-23 17:40:00 | lookback=7d | 所：GFEX SHFE INE CZCE CFFEX DCE ===",
+        "selected": []
+      },
+      {
+        "start_header": "=== 结算参数日更 | 2026-11-23 19:00:00 | lookback=7d | 所：GFEX SHFE INE CZCE CFFEX DCE ===",
+        "selected": []
+      },
+      {
+        "start_header": "=== 结算参数日更 | 2026-11-24 07:10:00 | lookback=7d | 所：GFEX SHFE INE CZCE CFFEX DCE ===",
+        "selected": [
+          "=== 收尾 2026-11-24 07:20:26 | GFEX=OK SHFE=OK INE=OK CZCE=OK CFFEX=OK DCE=FAIL(124) | 退出码 1 ==="
+        ]
+      },
+      {
+        "start_header": "=== 结算参数日更 | 2026-11-24 17:40:00 | lookback=7d | 所：GFEX SHFE INE CZCE CFFEX DCE ===",
+        "selected": [
+          "DCE：工作日 5 天，待抓 5 天（2026-11-18 → 2026-11-24）",
+          "=== 收尾 2026-11-24 17:40:44 | GFEX=OK SHFE=OK INE=OK CZCE=OK CFFEX=OK DCE=OK | 退出码 0 ==="
+        ]
+      }
+    ],
+    "attempts_file": "/home/ghls/dbm-exchange-settle/data/dce/attempts.jsonl",
+    "first_capture": {
+      "exchange": "DCE",
+      "requested_date": "2026-11-23",
+      "checked_at": "2026-11-24T09:40:42.701125+00:00",
+      "status": "data",
+      "http": 200,
+      "sha256": "13cef385f10c1b275d8ab7f182a2f4ee9852cab00d189658b3d32f7bb7b05195"
+    },
+    "first_capture_shanghai": "2026-11-24T17:40:42.701125+08:00"
+  },
+  "later_source_validation": "19/19 derivable on review using the subsequently received DCE rows",
+  "independent_local": "/home/elfbob/claude-code/futures_strategies/docs/requests/2026-12-02-m02-recovery-review/evidence/independent-natural-2026-11-24.json",
+  "morning_precheck_local": "/home/elfbob/claude-code/futures_strategies/docs/requests/2026-12-02-m02-recovery-review/evidence/morning-2026-11-24.json",
+  "next_natural_evidence": "Pre-open immutable ready target and clean precheck, followed by the one-row same-date natural verdict with empty alerts and same-date independent PASS."
+}

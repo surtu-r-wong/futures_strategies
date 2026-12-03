@@ -1,0 +1,253 @@
+{
+ "schema": "m02-acceptance-futures-v2.v1",
+ "side": "futures-v2",
+ "trade_date": "2026-11-24",
+ "account": "m02-futures-observation-v2-shadow",
+ "store": "/home/elfbob/jobs/m02-futures-v2/state-shadow/account.sqlite",
+ "checks": {
+  "shape": {
+   "ok": true,
+   "detail": {
+    "ledger_periods": 2,
+    "publications": 0
+   }
+  },
+  "policy": {
+   "ok": true,
+   "detail": {
+    "daily_policy": {
+     "target_missing": "hold_and_mark",
+     "untradable": "hold_prior_quantity"
+    }
+   }
+  },
+  "target_binding": {
+   "ok": true,
+   "detail": {
+    "status": "valid",
+    "csv_sha256": "4318e538b2ec6bb3",
+    "rows": 68,
+    "signal_date": "2026-11-23",
+    "available_at": "2026-11-24T08:30:38.813802+08:00"
+   }
+  },
+  "execution_prices": {
+   "ok": true,
+   "detail": {
+    "contracts": 69,
+    "mismatch": []
+   }
+  },
+  "tradability": {
+   "ok": true,
+   "detail": {
+    "untradable": {}
+   }
+  },
+  "sizing": {
+   "ok": true,
+   "detail": {
+    "recomputed": {
+     "A2701.DCE": -70.0,
+     "AD2701.SHF": 17.0,
+     "AG2702.SHF": -16.0,
+     "AL2701.SHF": 20.0,
+     "AO2701.SHF": 13.0,
+     "AP2701.CZC": 99.0,
+     "AU2702.SHF": -2.0,
+     "B2701.DCE": -161.0,
+     "BC2612.INE": 5.0,
+     "BR2701.SHF": -68.0,
+     "BU2701.SHF": 104.0,
+     "BZ2701.DCE": 13.0,
+     "C2701.DCE": -153.0,
+     "CF2701.CZC": 6.0,
+     "CJ2701.CZC": -199.0,
+     "CS2701.DCE": -231.0,
+     "CU2701.SHF": 6.0,
+     "CY2701.CZC": 3.0,
+     "EB2701.DCE": -7.0,
+     "EC2701.INE": 41.0,
+     "EG2701.DCE": 116.0,
+     "FG2701.CZC": 189.0,
+     "FU2701.SHF": 160.0,
+     "HC2701.SHF": -51.0,
+     "I2701.DCE": 19.0,
+     "J2701.DCE": 27.0,
+     "JD2701.DCE": 157.0,
+     "JM2701.DCE": 72.0,
+     "L2701.DCE": 114.0,
+     "LC2701.GFE": -40.0,
+     "LH2703.DCE": -28.0,
+     "LU2701.INE": 69.0,
+     "M2701.DCE": -130.0,
+     "MA2701.CZC": 161.0,
+     "NI2701.SHF": -10.0,
+     "NR2701.INE": -37.0,
+     "OI2701.CZC": 35.0,
+     "OP2701.SHF": -6.0,
+     "P2701.DCE": -78.0,
+     "PB2701.SHF": 11.0,
+     "PD2702.GFE": -8.0,
+     "PF2701.CZC": 54.0,
+     "PG2701.DCE": -29.0,
+     "PK2703.CZC": -28.0,
+     "PL2701.CZC": 24.0,
+     "PP2701.DCE": 122.0,
+     "PR2701.CZC": 23.0,
+     "PS2701.GFE": -46.0,
+     "PT2702.GFE": -9.0,
+     "PX2701.CZC": -69.0,
+     "RB2701.SHF": -3.0,
+     "RM2701.CZC": 72.0,
+     "RU2701.SHF": -28.0,
+     "SA2701.CZC": -252.0,
+     "SC2701.INE": -8.0,
+     "SF2701.CZC": 139.0,
+     "SH2701.CZC": 102.0,
+     "SI2701.GFE": -11.0,
+     "SM2701.CZC": 3.0,
+     "SN2701.SHF": 3.0,
+     "SP2701.SHF": 39.0,
+     "SR2701.CZC": -43.0,
+     "SS2701.SHF": -57.0,
+     "TA2701.CZC": 49.0,
+     "UR2701.CZC": -158.0,
+     "V2701.DCE": -83.0,
+     "Y2701.DCE": -28.0,
+     "ZN2701.SHF": -6.0
+    },
+    "engine": {
+     "A2701.DCE": -70.0,
+     "AD2701.SHF": 17.0,
+     "AG2702.SHF": -16.0,
+     "AL2701.SHF": 20.0,
+     "AO2701.SHF": 13.0,
+     "AP2701.CZC": 99.0,
+     "AU2702.SHF": -2.0,
+     "B2701.DCE": -161.0,
+     "BC2612.INE": 5.0,
+     "BR2701.SHF": -68.0,
+     "BU2701.SHF": 104.0,
+     "BZ2701.DCE": 13.0,
+     "C2701.DCE": -153.0,
+     "CF2701.CZC": 6.0,
+     "CJ2701.CZC": -199.0,
+     "CS2701.DCE": -231.0,
+     "CU2701.SHF": 6.0,
+     "CY2701.CZC": 3.0,
+     "EB2701.DCE": -7.0,
+     "EC2701.INE": 41.0,
+     "EG2701.DCE": 116.0,
+     "FG2701.CZC": 189.0,
+     "FU2701.SHF": 160.0,
+     "HC2701.SHF": -51.0,
+     "I2701.DCE": 19.0,
+     "J2701.DCE": 27.0,
+     "JD2701.DCE": 157.0,
+     "JM2701.DCE": 72.0,
+     "L2701.DCE": 114.0,
+     "LC2701.GFE": -40.0,
+     "LH2703.DCE": -28.0,
+     "LU2701.INE": 69.0,
+     "M2701.DCE": -130.0,
+     "MA2701.CZC": 161.0,
+     "NI2701.SHF": -10.0,
+     "NR2701.INE": -37.0,
+     "OI2701.CZC": 35.0,
+     "OP2701.SHF": -6.0,
+     "P2701.DCE": -78.0,
+     "PB2701.SHF": 11.0,
+     "PD2702.GFE": -8.0,
+     "PF2701.CZC": 54.0,
+     "PG2701.DCE": -29.0,
+     "PK2703.CZC": -28.0,
+     "PL2701.CZC": 24.0,
+     "PP2701.DCE": 122.0,
+     "PR2701.CZC": 23.0,
+     "PS2701.GFE": -46.0,
+     "PT2702.GFE": -9.0,
+     "PX2701.CZC": -69.0,
+     "RB2701.SHF": -3.0,
+     "RM2701.CZC": 72.0,
+     "RU2701.SHF": -28.0,
+     "SA2701.CZC": -252.0,
+     "SC2701.INE": -8.0,
+     "SF2701.CZC": 139.0,
+     "SH2701.CZC": 102.0,
+     "SI2701.GFE": -11.0,
+     "SM2701.CZC": 3.0,
+     "SN2701.SHF": 3.0,
+     "SP2701.SHF": 39.0,
+     "SR2701.CZC": -43.0,
+     "SS2701.SHF": -57.0,
+     "TA2701.CZC": 49.0,
+     "UR2701.CZC": -158.0,
+     "V2701.DCE": -83.0,
+     "Y2701.DCE": -28.0,
+     "ZN2701.SHF": -6.0
+    },
+    "pretrade_nav": 98872084.59894
+   }
+  },
+  "trades": {
+   "ok": true,
+   "detail": {
+    "trades": 63,
+    "bad": []
+   }
+  },
+  "fees": {
+   "ok": true,
+   "detail": {
+    "recomputed": 24972.948159999996,
+    "engine": 24972.94816
+   }
+  },
+  "settle_vs_db": {
+   "ok": true,
+   "detail": {
+    "contracts": 68,
+    "mismatch": []
+   }
+  },
+  "pnl": {
+   "ok": true,
+   "detail": {
+    "gap": -1111294.999999999,
+    "intraday": 200354.99999999919,
+    "engine_gap": -1111294.9999999963,
+    "engine_intraday": 200355.0000000037
+   }
+  },
+  "nav": {
+   "ok": true,
+   "detail": {
+    "recomputed": 99047466.65078,
+    "engine": 99047466.65078,
+    "opening": 99983379.59894
+   }
+  },
+  "row": {
+   "ok": true,
+   "detail": {
+    "daily_return": -0.009360685265032975,
+    "unit_nav": 0.9904746665078,
+    "gross_ratio": 2.1998675722644956,
+    "margin_ratio": 0.26510207113705336
+   }
+  }
+ },
+ "numbers": {
+  "ledger": 2,
+  "unit_nav": 0.9904746665078,
+  "daily_return": -0.009360685265032975,
+  "nav": 99047466.65078,
+  "fees": 24972.94816,
+  "positions": 68,
+  "target_status": "valid",
+  "untradable": {}
+ },
+ "status": "PASS",
+ "generated_at": "2026-11-24T23:55:03.187374+08:00"
+}

@@ -1,0 +1,192 @@
+{
+  "observed_at": "2026-12-03T11:01:34.799286+08:00",
+  "historical_shadow_head": "2026-11-26",
+  "historical_next": "2026-11-27",
+  "genesis": {
+    "path": "/home/elfbob/jobs/m02-futures-v2/state-shadow/account.sqlite.genesis.json",
+    "sha256": "eaa4acf932853c930fe06e16e279c32e88caa3f66b7e4c9eee57e183394a2e17",
+    "status": true,
+    "config": "84dce49d66ce1b15b95f88e82f827fdb4534c2b400de0f0e88e4c55a584346a4"
+  },
+  "natural": [
+    {
+      "day": "2026-11-23",
+      "verdict_sha256": "52487aa95e00b3cbe76125d203001f63f34d38d418f1a097aa7cb2d7d9fd17dc",
+      "nightly": "PASS",
+      "alerts": 0,
+      "row_dates": [
+        "2026-11-23"
+      ],
+      "engine": "e30cb3ebac3a33fcd557c8b223a9abdccc1d49f54fdc63d7a26e5f1ffd3c963b",
+      "spec": "2f1d9f11942bf3de42e6eb7c2c3cd6ea4cd114b5f676166cc439b4f4a51f42e9",
+      "account": "m02-futures-observation-v2-shadow",
+      "independent": "PASS",
+      "independent_sha256": "db53e7180d22b88e302c7d88f97ae86a9e4475dd58ff103fb3df26bccdd44804",
+      "independent_checks_all_pass": true
+    },
+    {
+      "day": "2026-11-24",
+      "verdict_sha256": "053752be09a1fc0f7faa4fb0dd45a56260ef49051139398d8da0e177070c2467",
+      "nightly": "PASS",
+      "alerts": 1,
+      "row_dates": [
+        "2026-11-24"
+      ],
+      "engine": "e30cb3ebac3a33fcd557c8b223a9abdccc1d49f54fdc63d7a26e5f1ffd3c963b",
+      "spec": "2f1d9f11942bf3de42e6eb7c2c3cd6ea4cd114b5f676166cc439b4f4a51f42e9",
+      "account": "m02-futures-observation-v2-shadow",
+      "independent": "PASS",
+      "independent_sha256": "aa419380b9d0338af578b2d4dc479675a983f56bec159f865305fbd38675e922",
+      "independent_checks_all_pass": true
+    },
+    {
+      "day": "2026-11-25",
+      "verdict_sha256": "960919cfe668313d748fa22f8243350541df5c7f34b55ee4f61afd8377f7ecf4",
+      "nightly": "PASS",
+      "alerts": 0,
+      "row_dates": [
+        "2026-11-25"
+      ],
+      "engine": "e30cb3ebac3a33fcd557c8b223a9abdccc1d49f54fdc63d7a26e5f1ffd3c963b",
+      "spec": "2f1d9f11942bf3de42e6eb7c2c3cd6ea4cd114b5f676166cc439b4f4a51f42e9",
+      "account": "m02-futures-observation-v2-shadow",
+      "independent": "PASS",
+      "independent_sha256": "eff8f6f3a1c44dec23b1a1ab02332b3155f1b09be470c91e34ee671a7030e4ac",
+      "independent_checks_all_pass": true
+    },
+    {
+      "day": "2026-11-26",
+      "verdict_sha256": "26019ee7bc3c24b716f4980226b740544c5a02312a28dccae55e741634ba2e1e",
+      "nightly": "PASS",
+      "alerts": 0,
+      "row_dates": [
+        "2026-11-26"
+      ],
+      "engine": "e30cb3ebac3a33fcd557c8b223a9abdccc1d49f54fdc63d7a26e5f1ffd3c963b",
+      "spec": "2f1d9f11942bf3de42e6eb7c2c3cd6ea4cd114b5f676166cc439b4f4a51f42e9",
+      "account": "m02-futures-observation-v2-shadow",
+      "independent": "PASS",
+      "independent_sha256": "8c645e8b4b8b5d735b2061fa0dfbc70ddb6de8ef1c14f0f8c41bea5d9c0bceac",
+      "independent_checks_all_pass": true
+    },
+    {
+      "day": "2026-11-27",
+      "verdict_sha256": "186af590e751555df3821832577b8b2e7bc78fc1f2ae3af978bed26dd3f541c2",
+      "nightly": "FAIL",
+      "alerts": 0,
+      "row_dates": [],
+      "engine": "e30cb3ebac3a33fcd557c8b223a9abdccc1d49f54fdc63d7a26e5f1ffd3c963b",
+      "spec": "2f1d9f11942bf3de42e6eb7c2c3cd6ea4cd114b5f676166cc439b4f4a51f42e9",
+      "account": "m02-futures-observation-v2-shadow",
+      "independent": null,
+      "independent_sha256": null,
+      "independent_checks_all_pass": false
+    }
+  ],
+  "bridge_isolated": true,
+  "bridge": {
+    "2026-11-30": {
+      "status": "PASS",
+      "stage": null,
+      "error": null,
+      "alerts": [],
+      "target_sha256": "b5c25d874afd566fabb34cb113a73c12d5ee24f9bf2fa54b7e92199c87da2752",
+      "independent": "PASS",
+      "independent_checks": 12,
+      "unit_nav": 1.0153548454814,
+      "trade_date": "2026-11-30"
+    },
+    "2026-12-01": {
+      "status": "PASS",
+      "stage": null,
+      "error": null,
+      "alerts": [],
+      "target_sha256": "5209fa0c754ecbb4b104c10aa11c02c2a3a460230dd82b49ccc564b4b0192d94",
+      "independent": "PASS",
+      "independent_checks": 12,
+      "unit_nav": 1.0231332586986002,
+      "trade_date": "2026-12-01"
+    },
+    "2026-12-02": {
+      "status": "PASS",
+      "stage": null,
+      "error": null,
+      "alerts": [],
+      "target_sha256": "e5886eb21723a4d023736a806812ab97ef50aacd80cb67c04397b7290fe70f57",
+      "independent": "PASS",
+      "independent_checks": 12,
+      "unit_nav": 1.0254904071751498,
+      "trade_date": "2026-12-02"
+    }
+  },
+  "bridge_next": "2026-12-03",
+  "targets_dec03": {
+    "manifest_sha256": "98e27e8a3cbc07ff6796ec37174233892a6f6b91324002e6ac123873d3481dad",
+    "status": "ready",
+    "signal": "2026-12-02",
+    "available_at": "2026-12-03T08:30:38.614508+08:00",
+    "precheck_ok": true,
+    "csv_sha256": "a6389799ffe0350425bbbdcb04c02abeddb1724a8e57569f557ca3317bc44d0a"
+  },
+  "calendar": {
+    "path": "/home/elfbob/jobs/m02-futures-v2/config/targets-calendar.json",
+    "sha256": "3eda2e8a50f7a29e168a14b1796a5e0221202dc622a492a1908d395ca70d95fd",
+    "intervals": [
+      {
+        "trade_date": "2026-12-03",
+        "signal_date": "2026-12-02",
+        "start_at": "2026-12-02T15:00:00+08:00",
+        "execution_at": "2026-12-03T09:30:00+08:00",
+        "end_at": "2026-12-03T15:00:00+08:00"
+      },
+      {
+        "trade_date": "2026-12-04",
+        "signal_date": "2026-12-03",
+        "start_at": "2026-12-03T15:00:00+08:00",
+        "execution_at": "2026-12-04T09:30:00+08:00",
+        "end_at": "2026-12-04T15:00:00+08:00"
+      },
+      {
+        "trade_date": "2026-12-07",
+        "signal_date": "2026-12-04",
+        "start_at": "2026-12-04T15:00:00+08:00",
+        "execution_at": "2026-12-07T09:30:00+08:00",
+        "end_at": "2026-12-07T15:00:00+08:00"
+      },
+      {
+        "trade_date": "2026-12-08",
+        "signal_date": "2026-12-07",
+        "start_at": "2026-12-07T15:00:00+08:00",
+        "execution_at": "2026-12-08T09:30:00+08:00",
+        "end_at": "2026-12-08T15:00:00+08:00"
+      },
+      {
+        "trade_date": "2026-12-09",
+        "signal_date": "2026-12-08",
+        "start_at": "2026-12-08T15:00:00+08:00",
+        "execution_at": "2026-12-09T09:30:00+08:00",
+        "end_at": "2026-12-09T15:00:00+08:00"
+      },
+      {
+        "trade_date": "2026-12-10",
+        "signal_date": "2026-12-09",
+        "start_at": "2026-12-09T15:00:00+08:00",
+        "execution_at": "2026-12-10T09:30:00+08:00",
+        "end_at": "2026-12-10T15:00:00+08:00"
+      },
+      {
+        "trade_date": "2026-12-11",
+        "signal_date": "2026-12-10",
+        "start_at": "2026-12-10T15:00:00+08:00",
+        "execution_at": "2026-12-11T09:30:00+08:00",
+        "end_at": "2026-12-11T15:00:00+08:00"
+      }
+    ]
+  },
+  "production_files_present": {
+    "account": false,
+    "feed": false,
+    "prepare": false,
+    "activate": false
+  }
+}

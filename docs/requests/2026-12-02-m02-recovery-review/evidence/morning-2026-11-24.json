@@ -1,0 +1,30 @@
+{
+  "trade_date": "2026-11-24",
+  "signal_date": "2026-11-23",
+  "spec_table_sha256": "2f1d9f11942bf3de42e6eb7c2c3cd6ea4cd114b5f676166cc439b4f4a51f42e9",
+  "nonzero_contracts": 68,
+  "spec_missing": {
+    "A2701.DCE": "A2701.DCE: no settlement-parameter/contract-info row",
+    "B2701.DCE": "B2701.DCE: no settlement-parameter/contract-info row",
+    "BZ2701.DCE": "BZ2701.DCE: no settlement-parameter/contract-info row",
+    "C2701.DCE": "C2701.DCE: no settlement-parameter/contract-info row",
+    "CS2701.DCE": "CS2701.DCE: no settlement-parameter/contract-info row",
+    "EB2701.DCE": "EB2701.DCE: no settlement-parameter/contract-info row",
+    "EG2701.DCE": "EG2701.DCE: no settlement-parameter/contract-info row",
+    "I2701.DCE": "I2701.DCE: no settlement-parameter/contract-info row",
+    "J2701.DCE": "J2701.DCE: no settlement-parameter/contract-info row",
+    "JD2701.DCE": "JD2701.DCE: no settlement-parameter/contract-info row",
+    "JM2701.DCE": "JM2701.DCE: no settlement-parameter/contract-info row",
+    "L2701.DCE": "L2701.DCE: no settlement-parameter/contract-info row",
+    "LH2703.DCE": "LH2703.DCE: no settlement-parameter/contract-info row",
+    "M2701.DCE": "M2701.DCE: no settlement-parameter/contract-info row",
+    "P2701.DCE": "P2701.DCE: no settlement-parameter/contract-info row",
+    "PG2701.DCE": "PG2701.DCE: no settlement-parameter/contract-info row",
+    "PP2701.DCE": "PP2701.DCE: no settlement-parameter/contract-info row",
+    "V2701.DCE": "V2701.DCE: no settlement-parameter/contract-info row",
+    "Y2701.DCE": "Y2701.DCE: no settlement-parameter/contract-info row"
+  },
+  "expiry_alerts": [],
+  "held_contracts": [],
+  "ok": false
+}

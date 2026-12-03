@@ -1,0 +1,6 @@
+{"status": "FAIL", "stage": "minute_gate", "error": "public.futures_minute has zero day-session rows for CZCE, DCE, GFEX, INE, SHFE on 2026-11-27 (collection not run yet); retry on a later night", "today": "2026-11-27"}
+[run] 2026-11-27T21:10:02+08:00 rc=2
+[retry] 2026-11-27T21:10:02+08:00 scheduling one retry at 2135
+{"status": "FAIL", "stage": "minute_gate", "error": "public.futures_minute has zero day-session rows for CZCE, DCE, GFEX, INE, SHFE on 2026-11-27 (collection not run yet); retry on a later night", "today": "2026-11-27"}
+[run] 2026-11-27T21:35:02+08:00 rc=2
+[exit] 2026-11-27T21:35:02+08:00 rc=2

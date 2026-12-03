@@ -1,0 +1,20 @@
+{
+ "schema": "m02-v2-nightly-verdict.v1",
+ "account_id": "m02-futures-observation-v2-shadow",
+ "mode": "commit",
+ "started_at": "2026-11-27T21:35:02.114998+08:00",
+ "host": "debian-server",
+ "commit": "c71be792701a37cf457f006c1735ba4b17bf3484",
+ "today": "2026-11-27",
+ "rows": [],
+ "dry_runs": [],
+ "alerts": [],
+ "spec_table_sha256": "2f1d9f11942bf3de42e6eb7c2c3cd6ea4cd114b5f676166cc439b4f4a51f42e9",
+ "engine_sha256": "e30cb3ebac3a33fcd557c8b223a9abdccc1d49f54fdc63d7a26e5f1ffd3c963b",
+ "status": "FAIL",
+ "stage": "minute_gate",
+ "error": "public.futures_minute has zero day-session rows for CZCE, DCE, GFEX, INE, SHFE on 2026-11-27 (collection not run yet); retry on a later night",
+ "minute_counts": {},
+ "trade_date": "2026-11-27",
+ "finished_at": "2026-11-27T21:35:02.387397+08:00"
+}
