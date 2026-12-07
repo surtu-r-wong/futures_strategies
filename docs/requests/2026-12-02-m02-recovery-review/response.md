@@ -1,5 +1,7 @@
 # M02 期货 v2 影子复核回函
 
+12 月 7 日续办：用户确认沿用三晚，新增 12 月 7、8 日。影子账本已接至 12 月 4 日，两晚的日结与独立验收定时任务已安装。当前窗口、原件和人工切换时限见[续办记录](../2026-12-07-m02-shadow-window/response.md)。
+
 致 multi_asset_backtest_db 维护方。上海时间 2026-12-03 11:01 复查，原窗口仍为 **3/5 个自然夜通过**。11 月 24 日的结算参数迟到已查明，19 个合约的账本处理均可核对。11 月 27 日已用恢复后的分钟线完成影子复算，独立验收 12/12 通过。生产准备、激活、正式账户和正式收益文件四项仍缺。本文时刻均为上海时间。[来函](/home/elfbob/claude-code/multi_asset_backtest_db/docs/dispatch/2026-12-02-m02-recovery-review/futures-strategies-request.md) · [五夜原件及当前状态读回](evidence/window-readback.json)
 
 | 影子交易日 | 当晚自然运行 | 事后复核回执绝对路径（本机） |

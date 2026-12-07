@@ -1,0 +1,50 @@
+{
+  "observed_at": "2026-12-07T21:10:25.832732+08:00",
+  "passed": 3,
+  "required": 5,
+  "nights": [
+    {
+      "day": "2026-11-23",
+      "status": "PASS",
+      "nightly_at": "2026-11-23T21:10:02.563460+08:00",
+      "accepted_at": "2026-11-23T23:55:03.073512+08:00",
+      "checks": 12,
+      "target_status": "valid",
+      "unit_nav": 0.9998337959894,
+      "verdict_sha256": "52487aa95e00b3cbe76125d203001f63f34d38d418f1a097aa7cb2d7d9fd17dc",
+      "acceptance_sha256": "db53e7180d22b88e302c7d88f97ae86a9e4475dd58ff103fb3df26bccdd44804"
+    },
+    {
+      "day": "2026-11-25",
+      "status": "PASS",
+      "nightly_at": "2026-11-25T21:10:02.630309+08:00",
+      "accepted_at": "2026-11-25T23:55:02.738883+08:00",
+      "checks": 12,
+      "target_status": "valid",
+      "unit_nav": 1.0023526639891,
+      "verdict_sha256": "960919cfe668313d748fa22f8243350541df5c7f34b55ee4f61afd8377f7ecf4",
+      "acceptance_sha256": "eff8f6f3a1c44dec23b1a1ab02332b3155f1b09be470c91e34ee671a7030e4ac"
+    },
+    {
+      "day": "2026-11-26",
+      "status": "PASS",
+      "nightly_at": "2026-11-26T21:10:01.974182+08:00",
+      "accepted_at": "2026-11-26T23:55:03.614258+08:00",
+      "checks": 12,
+      "target_status": "valid",
+      "unit_nav": 1.0170144946150002,
+      "verdict_sha256": "26019ee7bc3c24b716f4980226b740544c5a02312a28dccae55e741634ba2e1e",
+      "acceptance_sha256": "8c645e8b4b8b5d735b2061fa0dfbc70ddb6de8ef1c14f0f8c41bea5d9c0bceac"
+    },
+    {
+      "day": "2026-12-07",
+      "status": "OPEN",
+      "reason": "[Errno 2] No such file or directory: '/home/elfbob/jobs/m02-acceptance/futures-v2-shadow-2026-12-07.json'"
+    },
+    {
+      "day": "2026-12-08",
+      "status": "OPEN",
+      "reason": "[Errno 2] No such file or directory: '/home/elfbob/jobs/m02-futures-v2/targets/2026-12-08/manifest.json'"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "installed_at": "2026-12-07T20:57:26.669458+08:00",
+  "host": "debian-server",
+  "crontab_before_sha256": "1d8d90ea6fad8202e9ab4ccc36bb13b13b96159671d19a4232f23b193b0de7bb",
+  "crontab_after_sha256": "0300b379ec99a9a9878882db68596fbc83de4a7bace17181e1e7b81f34551e10",
+  "bridge_sha256": "d69540943d213f77f3f639a003a48a6ec8a569e3016c4f2c557cfb4dfefc2c74",
+  "shadow_dates": [
+    "2026-12-07",
+    "2026-12-08"
+  ],
+  "readback_exact": true,
+  "validator_sha256": "9e7130161d39fb0ccbc346806ec7467a111aee010fd3fc065ac4bb4efac1f7ee",
+  "nightly_script_sha256": "4b586c8f1472f5fb3d2fe42cf6f60a74535077af5481e41256e60191d76a4aa0",
+  "shadow_line": "10 21 * * 1-5 [ \"$(date +\\%Y\\%m\\%d)\" -ge 20261207 ] && [ \"$(date +\\%Y\\%m\\%d)\" -le 20261208 ] && ulimit -v 2000000 && OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 ARROW_DEFAULT_MEMORY_POOL=system M02_V2_EXTRA_ARGS=\"--max-intervals 1\" M02_V2_STATE_DIR=/home/elfbob/jobs/m02-futures-v2/state-shadow M02_V2_ACCOUNT=m02-futures-observation-v2-shadow M02_V2_TARGETS=/home/elfbob/jobs/m02-futures-v2/targets /bin/bash /home/elfbob/jobs/m02-futures-v2/current/scripts/m02_v2_nightly.sh",
+  "acceptance_line": "55 23 * * 1-5 [ \"$(date +\\%Y\\%m\\%d)\" -ge 20261207 ] && [ \"$(date +\\%Y\\%m\\%d)\" -le 20261208 ] && ulimit -v 2000000 && OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 /home/elfbob/claude-code/stock_selector/.venv/bin/python -B /home/elfbob/jobs/m02-acceptance/m02_acceptance_nightly.py futures-v2 --store /home/elfbob/jobs/m02-futures-v2/state-shadow/account.sqlite --account m02-futures-observation-v2-shadow --targets-root /home/elfbob/jobs/m02-futures-v2/targets --date \"$(date +\\%F)\" --out \"/home/elfbob/jobs/m02-acceptance/futures-v2-shadow-$(date +\\%F).json\" >> \"/home/elfbob/jobs/m02-futures-v2/config/reschedule-20261207/independent-$(date +\\%F).log\" 2>&1",
+  "backup": "/home/elfbob/jobs/m02-futures-v2/config/reschedule-20261207/user-cron-before"
+}

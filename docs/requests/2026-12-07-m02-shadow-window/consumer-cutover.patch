@@ -1,0 +1,120 @@
+--- a/config/m02_calendar_sources.json
++++ b/config/m02_calendar_sources.json
+@@ -15,10 +15,10 @@
+     },
+     {
+       "kind": "futures_intervals",
+-      "path": "../docs/dispatch/2026-11-20-m02-return-recovery/futures-production-calendar/calendar.json",
+-      "sha256": "29069804f88830a48e756547dcea7a848282f5b79e150aa7aab63d54f995f899",
+-      "manifest": "../docs/dispatch/2026-11-20-m02-return-recovery/futures-production-calendar/build-manifest.json",
+-      "manifest_sha256": "0dc3829cfc227cea110f7a220fea80bc06234702bad948040446863ee62d8338"
++      "path": "~/claude-code/futures_strategies/docs/requests/2026-12-07-m02-shadow-window/candidate-production/calendar.json",
++      "sha256": "18ad718bd7d344ff5f8b45ef130db89981381e8609e155f508638dc2fc835815",
++      "manifest": "~/claude-code/futures_strategies/docs/requests/2026-12-07-m02-shadow-window/candidate-production/build-manifest.json",
++      "manifest_sha256": "49fec1abbcf7ba57bc2e366ca9aa30cfb7c20992a93c8902f79b68cf3b26f231"
+     }
+   ]
+ }
+--- a/config/m02_return_calendars.json
++++ b/config/m02_return_calendars.json
+@@ -139,19 +139,12 @@
+       "timezone": "Asia/Shanghai"
+     },
+     {
+-      "calendar_id": "m02-futures-v2-cn-2026-11-30_2027-12-31",
+-      "source": "futures_intervals /home/elfbob/claude-code/multi_asset_backtest_db/docs/dispatch/2026-11-20-m02-return-recovery/futures-production-calendar/calendar.json sha256=29069804f88830a48e756547dcea7a848282f5b79e150aa7aab63d54f995f899",
+-      "available_at": "2026-11-20T14:15:18.566146+08:00",
+-      "covered_from": "2026-11-30",
++      "calendar_id": "m02-futures-v2-cn-2026-12-09_2027-12-31",
++      "source": "futures_intervals /home/elfbob/claude-code/futures_strategies/docs/requests/2026-12-07-m02-shadow-window/candidate-production/calendar.json sha256=18ad718bd7d344ff5f8b45ef130db89981381e8609e155f508638dc2fc835815",
++      "available_at": "2026-12-07T20:58:57.024420+08:00",
++      "covered_from": "2026-12-09",
+       "covered_through": "2027-12-31",
+       "dates": [
+-        "2026-11-30",
+-        "2026-12-01",
+-        "2026-12-02",
+-        "2026-12-03",
+-        "2026-12-04",
+-        "2026-12-07",
+-        "2026-12-08",
+         "2026-12-09",
+         "2026-12-10",
+         "2026-12-11",
+@@ -434,16 +427,16 @@
+     },
+     {
+       "kind": "futures_intervals",
+-      "path": "/home/elfbob/claude-code/multi_asset_backtest_db/docs/dispatch/2026-11-20-m02-return-recovery/futures-production-calendar/calendar.json",
+-      "sha256": "29069804f88830a48e756547dcea7a848282f5b79e150aa7aab63d54f995f899"
++      "path": "/home/elfbob/claude-code/futures_strategies/docs/requests/2026-12-07-m02-shadow-window/candidate-production/calendar.json",
++      "sha256": "18ad718bd7d344ff5f8b45ef130db89981381e8609e155f508638dc2fc835815"
+     },
+     {
+       "kind": "futures_build_manifest",
+-      "path": "/home/elfbob/claude-code/multi_asset_backtest_db/docs/dispatch/2026-11-20-m02-return-recovery/futures-production-calendar/build-manifest.json",
+-      "sha256": "0dc3829cfc227cea110f7a220fea80bc06234702bad948040446863ee62d8338"
++      "path": "/home/elfbob/claude-code/futures_strategies/docs/requests/2026-12-07-m02-shadow-window/candidate-production/build-manifest.json",
++      "sha256": "49fec1abbcf7ba57bc2e366ca9aa30cfb7c20992a93c8902f79b68cf3b26f231"
+     }
+   ],
+   "scope": "published producer schedules pinned by sha256; not exchange certification of actual sessions",
+   "sources_file": "/home/elfbob/claude-code/multi_asset_backtest_db/config/m02_calendar_sources.json",
+-  "sources_file_sha256": "3e209cd03f47bf2428b74a32ba70b53e7b031fc202252146ede1c38280e6c815"
++  "sources_file_sha256": "88539b0fcae400ce43dbd45ec8eb6d8d53b1fee07635c1c7e3913330cce47ebf"
+ }
+--- a/config/project_registry.json
++++ b/config/project_registry.json
+@@ -77,7 +77,7 @@
+         {
+           "feed_id": "daily_follow_v2",
+           "path": "~/claude-code/multi_asset_backtest_db/runs/m02_feeds/futures_strategies/daily_follow_v2/latest.json",
+-          "expected_from": "2026-11-30"
++          "expected_from": "2026-12-09"
+         }
+       ],
+       "return_ready_by": "21:50",
+--- a/scripts/m02_pull_feeds.py
++++ b/scripts/m02_pull_feeds.py
+@@ -22,7 +22,7 @@
+     'futures_strategies': '/home/elfbob/jobs/m02-futures/state/feed/latest.json',
+ }
+ V2_FEED = '/home/elfbob/jobs/m02-futures-v2/state-production/feed/latest.json'
+-V2_FIRST_DAY = date(2026, 11, 30)
++V2_FIRST_DAY = date(2026, 12, 9)
+ OUT = Path(__file__).resolve().parents[1] / 'runs/m02_feeds'
+
+
+@@ -67,7 +67,7 @@
+         version = series['strategy']['version']
+         if not (feed['source_project'] == 'futures_strategies' and series['mode'] == 'paper'
+                 and version.startswith('m02-futures-observation-v2:')
+-                and series['calendar_id'] == 'm02-futures-v2-cn-2026-11-30_2027-12-31'
++                and series['calendar_id'] == 'm02-futures-v2-cn-2026-12-09_2027-12-31'
+                 and rows[0]['trade_date'] == V2_FIRST_DAY.isoformat() and day >= V2_FIRST_DAY):
+             raise ValueError('wrong futures production series')
+         path = f'/home/elfbob/jobs/m02-acceptance/futures-v2-production-{day}.json'
+--- a/tests/test_m02_return_integration.py
++++ b/tests/test_m02_return_integration.py
+@@ -208,17 +208,17 @@
+     def ids(day):
+         return [r['feed_id'] for r in feed_locations(registry, cfg.parent, report_date=date.fromisoformat(day))
+                 if r['source_project'] == 'futures_strategies']
+-    assert ids('2026-11-29') == ['main']
+-    assert ids('2026-11-30') == ['main', 'daily_follow_v2']
++    assert ids('2026-12-08') == ['main']
++    assert ids('2026-12-09') == ['main', 'daily_follow_v2']
+
+
+ def test_published_v2_bytes_require_matching_independent_verdict(tmp_path, monkeypatch):
+     import m02_acceptance_nightly as acceptance
+-    day = '2026-11-30'
++    day = '2026-12-09'
+     row = dict(trade_date=day, daily_return=.01, unit_nav=1.01)
+     feed = dict(source_project='futures_strategies', series=[
+         dict(mode='paper', strategy={'version':'m02-futures-observation-v2:config:engine'},
+-             calendar_id='m02-futures-v2-cn-2026-11-30_2027-12-31', rows=[row])])
++             calendar_id='m02-futures-v2-cn-2026-12-09_2027-12-31', rows=[row])])
+     raw = json.dumps(feed).encode()
+     sha = hashlib.sha256(raw).hexdigest()
+     v = dict(schema='m02-acceptance-futures-v2.v1', status='PASS', trade_date=day,

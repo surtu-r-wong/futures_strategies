@@ -1,0 +1,16 @@
+{
+  "installed_at": "2026-12-07T21:06:48.557535+08:00",
+  "host": "debian-server",
+  "crontab_before_sha256": "0300b379ec99a9a9878882db68596fbc83de4a7bace17181e1e7b81f34551e10",
+  "crontab_after_sha256": "5556dc07528fef75934ae0cb6db79ffd366bbea035c29607e137b21209c9baab",
+  "parent_schedule_receipt_sha256": "0d258ac5b25a2375d4d5c8add1cddd8a1c813094b7cd70c49f99944457928cea",
+  "readback_exact": true,
+  "review_sha256": "6afa37ec173db6a6d3b042b87c4668a34dd18dd9b8dffacdac49717462888fa8",
+  "wrapper_sha256": "db102de37c5affbe4d727401730ba458deffb6211f047ef59a449bf47f5e85cd",
+  "shadow_line": "10 21 * * 1-5 [ \"$(date +\\%Y\\%m\\%d)\" -ge 20261207 ] && [ \"$(date +\\%Y\\%m\\%d)\" -le 20261208 ] && ulimit -v 2000000 && OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 ARROW_DEFAULT_MEMORY_POOL=system M02_V2_EXTRA_ARGS=\"--max-intervals 1\" M02_V2_STATE_DIR=/home/elfbob/jobs/m02-futures-v2/state-shadow M02_V2_ACCOUNT=m02-futures-observation-v2-shadow M02_V2_TARGETS=/home/elfbob/jobs/m02-futures-v2/targets /bin/bash /home/elfbob/jobs/m02-futures-v2/current/scripts/m02_v2_nightly.sh",
+  "acceptance_line": "55 23 * * 1-5 [ \"$(date +\\%Y\\%m\\%d)\" -ge 20261207 ] && [ \"$(date +\\%Y\\%m\\%d)\" -le 20261208 ] && /bin/bash /home/elfbob/jobs/m02-futures-v2/config/reschedule-20261207/accept_shadow.sh",
+  "snapshots": [
+    "/home/elfbob/jobs/m02-futures-v2/config/reschedule-20261207/window-2026-12-07.json",
+    "/home/elfbob/jobs/m02-futures-v2/config/reschedule-20261207/window-2026-12-08.json"
+  ]
+}
