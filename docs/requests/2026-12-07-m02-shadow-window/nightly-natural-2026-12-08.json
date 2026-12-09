@@ -1,0 +1,1397 @@
+{
+ "schema": "m02-v2-nightly-verdict.v1",
+ "account_id": "m02-futures-observation-v2-shadow",
+ "mode": "commit",
+ "started_at": "2026-12-08T21:10:01.499707+08:00",
+ "host": "debian-server",
+ "commit": "c71be792701a37cf457f006c1735ba4b17bf3484",
+ "today": "2026-12-08",
+ "rows": [
+  {
+   "trade_date": "2026-12-08",
+   "target_status": "valid",
+   "target_missing": null,
+   "target_csv_sha256": "6bba0a84f13d770d074711cb5e09215034453c7e071ccaed8d9fe56b52390901",
+   "target_available_at": "2026-12-08T08:30:38.649047+08:00",
+   "signal_date": "2026-12-07",
+   "execution_prices": {
+    "A2701.DCE": 5185.0,
+    "AD2702.SHF": 19790.0,
+    "AG2702.SHF": 10802.0,
+    "AL2702.SHF": 19990.0,
+    "AO2702.SHF": 2592.0,
+    "AP2705.CZC": 4921.0,
+    "AU2702.SHF": 811.04,
+    "B2701.DCE": 3861.0,
+    "BC2701.INE": 84690.0,
+    "BR2702.SHF": 15940.0,
+    "BU2702.SHF": 4128.0,
+    "BZ2701.DCE": 7454.0,
+    "C2701.DCE": 2139.0,
+    "C2703.DCE": 2140.0,
+    "CF2701.CZC": 15510.0,
+    "CJ2705.CZC": 5495.0,
+    "CS2701.DCE": 2406.0,
+    "CU2701.SHF": 94610.0,
+    "CY2703.CZC": 20785.0,
+    "EB2701.DCE": 8594.0,
+    "EC2701.INE": 3227.5,
+    "EG2701.DCE": 5212.0,
+    "FG2701.CZC": 859.0,
+    "FU2701.SHF": 3837.0,
+    "HC2705.SHF": 3162.0,
+    "I2705.DCE": 639.0,
+    "J2701.DCE": 2179.5,
+    "JD2701.DCE": 3070.0,
+    "JM2701.DCE": 1493.0,
+    "L2701.DCE": 8715.0,
+    "LC2705.GFE": 83620.0,
+    "LH2703.DCE": 9050.0,
+    "LU2702.INE": 4649.0,
+    "M2701.DCE": 3161.0,
+    "MA2701.CZC": 3399.0,
+    "NI2701.SHF": 116360.0,
+    "NR2702.INE": 17160.0,
+    "OI2701.CZC": 10060.0,
+    "OP2702.SHF": 3596.0,
+    "P2705.DCE": 8753.0,
+    "PB2701.SHF": 15455.0,
+    "PD2702.GFE": 230.3,
+    "PF2701.CZC": 7720.0,
+    "PF2702.CZC": 7564.0,
+    "PG2701.DCE": 5789.0,
+    "PK2703.CZC": 7598.0,
+    "PL2702.CZC": 8632.0,
+    "PP2701.DCE": 9249.0,
+    "PR2701.CZC": 7838.0,
+    "PS2701.GFE": 32165.0,
+    "PT2702.GFE": 339.1,
+    "PX2701.CZC": 8034.0,
+    "RB2705.SHF": 3024.0,
+    "RM2703.CZC": 2247.0,
+    "RU2705.SHF": 20010.0,
+    "SA2701.CZC": 969.0,
+    "SC2701.INE": 583.0,
+    "SF2703.CZC": 5754.0,
+    "SH2701.CZC": 1596.0,
+    "SI2701.GFE": 8330.0,
+    "SM2703.CZC": 5796.0,
+    "SN2701.SHF": 320300.0,
+    "SP2703.SHF": 4516.0,
+    "SR2701.CZC": 5120.0,
+    "SS2701.SHF": 13670.0,
+    "TA2701.CZC": 5958.0,
+    "UR2701.CZC": 1708.0,
+    "V2701.DCE": 5004.0,
+    "Y2705.DCE": 8267.0,
+    "ZN2701.SHF": 23805.0
+   },
+   "untradable": {},
+   "new_contracts": [
+    "C2703.DCE",
+    "PF2702.CZC"
+   ],
+   "trades": [
+    {
+     "contract": "AD2702.SHF",
+     "action": "close",
+     "quantity_change": -1.0,
+     "price": 19790.0,
+     "fee": 90.0445
+    },
+    {
+     "contract": "AL2702.SHF",
+     "action": "close",
+     "quantity_change": -1.0,
+     "price": 19990.0,
+     "fee": 43.279999999999994
+    },
+    {
+     "contract": "AO2702.SHF",
+     "action": "close",
+     "quantity_change": -4.0,
+     "price": 2592.0,
+     "fee": 105.7536
+    },
+    {
+     "contract": "B2701.DCE",
+     "action": "open",
+     "quantity_change": -5.0,
+     "price": 3861.0,
+     "fee": 82.72
+    },
+    {
+     "contract": "BC2701.INE",
+     "action": "close",
+     "quantity_change": 3.0,
+     "price": 84690.0,
+     "fee": 522.11385
+    },
+    {
+     "contract": "BR2702.SHF",
+     "action": "open",
+     "quantity_change": -8.0,
+     "price": 15940.0,
+     "fee": 269.0672
+    },
+    {
+     "contract": "BU2702.SHF",
+     "action": "open",
+     "quantity_change": 4.0,
+     "price": 4128.0,
+     "fee": 75.1296
+    },
+    {
+     "contract": "BZ2701.DCE",
+     "action": "open",
+     "quantity_change": 4.0,
+     "price": 7454.0,
+     "fee": 370.99199999999996
+    },
+    {
+     "contract": "C2701.DCE",
+     "action": "close",
+     "quantity_change": 2.0,
+     "price": 2139.0,
+     "fee": 19.752
+    },
+    {
+     "contract": "C2701.DCE",
+     "action": "close",
+     "quantity_change": 10.0,
+     "price": 2139.0,
+     "fee": 98.75999999999999
+    },
+    {
+     "contract": "C2701.DCE",
+     "action": "close",
+     "quantity_change": 63.0,
+     "price": 2139.0,
+     "fee": 622.1879999999999
+    },
+    {
+     "contract": "C2701.DCE",
+     "action": "close",
+     "quantity_change": 1.0,
+     "price": 2139.0,
+     "fee": 9.876
+    },
+    {
+     "contract": "C2701.DCE",
+     "action": "close",
+     "quantity_change": 8.0,
+     "price": 2139.0,
+     "fee": 79.008
+    },
+    {
+     "contract": "C2703.DCE",
+     "action": "open",
+     "quantity_change": -84.0,
+     "price": 2140.0,
+     "fee": 829.9200000000001
+    },
+    {
+     "contract": "CF2701.CZC",
+     "action": "open",
+     "quantity_change": -3.0,
+     "price": 15510.0,
+     "fee": 107.25
+    },
+    {
+     "contract": "CJ2705.CZC",
+     "action": "open",
+     "quantity_change": -50.0,
+     "price": 5495.0,
+     "fee": 714.5
+    },
+    {
+     "contract": "CS2701.DCE",
+     "action": "open",
+     "quantity_change": -7.0,
+     "price": 2406.0,
+     "fee": 78.918
+    },
+    {
+     "contract": "CY2703.CZC",
+     "action": "close",
+     "quantity_change": 3.0,
+     "price": 20785.0,
+     "fee": 128.01000000000002
+    },
+    {
+     "contract": "EB2701.DCE",
+     "action": "open",
+     "quantity_change": 27.0,
+     "price": 8594.0,
+     "fee": 493.77599999999995
+    },
+    {
+     "contract": "EC2701.INE",
+     "action": "open",
+     "quantity_change": 1.0,
+     "price": 3227.5,
+     "fee": 171.0575
+    },
+    {
+     "contract": "EG2701.DCE",
+     "action": "close",
+     "quantity_change": -3.0,
+     "price": 5212.0,
+     "fee": 72.444
+    },
+    {
+     "contract": "FG2701.CZC",
+     "action": "open",
+     "quantity_change": 9.0,
+     "price": 859.0,
+     "fee": 81.648
+    },
+    {
+     "contract": "FU2701.SHF",
+     "action": "open",
+     "quantity_change": 8.0,
+     "price": 3837.0,
+     "fee": 139.6668
+    },
+    {
+     "contract": "HC2705.SHF",
+     "action": "open",
+     "quantity_change": -18.0,
+     "price": 3162.0,
+     "fee": 290.2716
+    },
+    {
+     "contract": "I2705.DCE",
+     "action": "close",
+     "quantity_change": -20.0,
+     "price": 639.0,
+     "fee": 651.78
+    },
+    {
+     "contract": "J2701.DCE",
+     "action": "open",
+     "quantity_change": 1.0,
+     "price": 2179.5,
+     "fee": 111.15450000000001
+    },
+    {
+     "contract": "JD2701.DCE",
+     "action": "open",
+     "quantity_change": 1.0,
+     "price": 3070.0,
+     "fee": 17.345499999999998
+    },
+    {
+     "contract": "JM2701.DCE",
+     "action": "close",
+     "quantity_change": -1.0,
+     "price": 1493.0,
+     "fee": 45.6858
+    },
+    {
+     "contract": "L2701.DCE",
+     "action": "open",
+     "quantity_change": 1.0,
+     "price": 8715.0,
+     "fee": 18.53
+    },
+    {
+     "contract": "LC2705.GFE",
+     "action": "open",
+     "quantity_change": -4.0,
+     "price": 83620.0,
+     "fee": 163.22624
+    },
+    {
+     "contract": "LH2703.DCE",
+     "action": "close",
+     "quantity_change": 2.0,
+     "price": 9050.0,
+     "fee": 147.696
+    },
+    {
+     "contract": "LU2702.INE",
+     "action": "open",
+     "quantity_change": 29.0,
+     "price": 4649.0,
+     "fee": 554.11431
+    },
+    {
+     "contract": "M2701.DCE",
+     "action": "open",
+     "quantity_change": -6.0,
+     "price": 3161.0,
+     "fee": 85.76400000000001
+    },
+    {
+     "contract": "MA2701.CZC",
+     "action": "close",
+     "quantity_change": -2.0,
+     "price": 3399.0,
+     "fee": 34.6698
+    },
+    {
+     "contract": "OI2701.CZC",
+     "action": "close",
+     "quantity_change": -2.0,
+     "price": 10060.0,
+     "fee": 84.88000000000001
+    },
+    {
+     "contract": "OP2702.SHF",
+     "action": "close",
+     "quantity_change": 12.0,
+     "price": 3596.0,
+     "fee": 728.40576
+    },
+    {
+     "contract": "P2705.DCE",
+     "action": "open",
+     "quantity_change": -1.0,
+     "price": 8753.0,
+     "fee": 37.762
+    },
+    {
+     "contract": "PB2701.SHF",
+     "action": "close",
+     "quantity_change": -2.0,
+     "price": 15455.0,
+     "fee": 68.6202
+    },
+    {
+     "contract": "PB2701.SHF",
+     "action": "close",
+     "quantity_change": -2.0,
+     "price": 15455.0,
+     "fee": 68.6202
+    },
+    {
+     "contract": "PB2701.SHF",
+     "action": "open",
+     "quantity_change": -1.0,
+     "price": 15455.0,
+     "fee": 34.3101
+    },
+    {
+     "contract": "PD2702.GFE",
+     "action": "close",
+     "quantity_change": 1.0,
+     "price": 230.3,
+     "fee": 117.453
+    },
+    {
+     "contract": "PD2702.GFE",
+     "action": "close",
+     "quantity_change": 3.0,
+     "price": 230.3,
+     "fee": 352.35900000000004
+    },
+    {
+     "contract": "PD2702.GFE",
+     "action": "close",
+     "quantity_change": 2.0,
+     "price": 230.3,
+     "fee": 234.906
+    },
+    {
+     "contract": "PF2701.CZC",
+     "action": "close",
+     "quantity_change": -1.0,
+     "price": 7720.0,
+     "fee": 17.64
+    },
+    {
+     "contract": "PF2701.CZC",
+     "action": "close",
+     "quantity_change": -11.0,
+     "price": 7720.0,
+     "fee": 194.04
+    },
+    {
+     "contract": "PF2701.CZC",
+     "action": "close",
+     "quantity_change": -9.0,
+     "price": 7720.0,
+     "fee": 158.76000000000002
+    },
+    {
+     "contract": "PF2701.CZC",
+     "action": "close",
+     "quantity_change": -9.0,
+     "price": 7720.0,
+     "fee": 158.76000000000002
+    },
+    {
+     "contract": "PF2701.CZC",
+     "action": "close",
+     "quantity_change": -11.0,
+     "price": 7720.0,
+     "fee": 194.04
+    },
+    {
+     "contract": "PF2702.CZC",
+     "action": "open",
+     "quantity_change": 38.0,
+     "price": 7564.0,
+     "fee": 658.464
+    },
+    {
+     "contract": "PG2701.DCE",
+     "action": "close",
+     "quantity_change": -4.0,
+     "price": 5789.0,
+     "fee": 211.648
+    },
+    {
+     "contract": "PK2703.CZC",
+     "action": "close",
+     "quantity_change": -1.0,
+     "price": 7598.0,
+     "fee": 17.396
+    },
+    {
+     "contract": "PL2702.CZC",
+     "action": "close",
+     "quantity_change": -1.0,
+     "price": 8632.0,
+     "fee": 72.356
+    },
+    {
+     "contract": "PR2701.CZC",
+     "action": "open",
+     "quantity_change": 3.0,
+     "price": 7838.0,
+     "fee": 160.48305
+    },
+    {
+     "contract": "PS2701.GFE",
+     "action": "open",
+     "quantity_change": 6.0,
+     "price": 32165.0,
+     "fee": 295.2747
+    },
+    {
+     "contract": "PT2702.GFE",
+     "action": "open",
+     "quantity_change": -2.0,
+     "price": 339.1,
+     "fee": 345.88199999999995
+    },
+    {
+     "contract": "PX2701.CZC",
+     "action": "close",
+     "quantity_change": 2.0,
+     "price": 8034.0,
+     "fee": 40.973400000000005
+    },
+    {
+     "contract": "RB2705.SHF",
+     "action": "open",
+     "quantity_change": 6.0,
+     "price": 3024.0,
+     "fee": 92.53439999999999
+    },
+    {
+     "contract": "RM2703.CZC",
+     "action": "close",
+     "quantity_change": -25.0,
+     "price": 2247.0,
+     "fee": 265.95
+    },
+    {
+     "contract": "RU2705.SHF",
+     "action": "open",
+     "quantity_change": -1.0,
+     "price": 20010.0,
+     "fee": 83.34
+    },
+    {
+     "contract": "SA2701.CZC",
+     "action": "open",
+     "quantity_change": -88.0,
+     "price": 969.0,
+     "fee": 869.7743999999999
+    },
+    {
+     "contract": "SC2701.INE",
+     "action": "close",
+     "quantity_change": 2.0,
+     "price": 583.0,
+     "fee": 510.4
+    },
+    {
+     "contract": "SF2703.CZC",
+     "action": "close",
+     "quantity_change": -18.0,
+     "price": 5754.0,
+     "fee": 246.74399999999997
+    },
+    {
+     "contract": "SH2701.CZC",
+     "action": "close",
+     "quantity_change": -2.0,
+     "price": 1596.0,
+     "fee": 48.8376
+    },
+    {
+     "contract": "SI2701.GFE",
+     "action": "open",
+     "quantity_change": -5.0,
+     "price": 8330.0,
+     "fee": 106.2075
+    },
+    {
+     "contract": "SN2701.SHF",
+     "action": "close",
+     "quantity_change": -2.0,
+     "price": 320300.0,
+     "fee": 262.84000000000003
+    },
+    {
+     "contract": "SP2703.SHF",
+     "action": "close",
+     "quantity_change": -3.0,
+     "price": 4516.0,
+     "fee": 57.17256
+    },
+    {
+     "contract": "SR2701.CZC",
+     "action": "close",
+     "quantity_change": 1.0,
+     "price": 5120.0,
+     "fee": 22.68
+    },
+    {
+     "contract": "SR2701.CZC",
+     "action": "close",
+     "quantity_change": 11.0,
+     "price": 5120.0,
+     "fee": 249.48
+    },
+    {
+     "contract": "SR2701.CZC",
+     "action": "close",
+     "quantity_change": 7.0,
+     "price": 5120.0,
+     "fee": 158.76000000000002
+    },
+    {
+     "contract": "SS2701.SHF",
+     "action": "open",
+     "quantity_change": -3.0,
+     "price": 13670.0,
+     "fee": 88.61999999999999
+    },
+    {
+     "contract": "TA2701.CZC",
+     "action": "close",
+     "quantity_change": 22.0,
+     "price": 5958.0,
+     "fee": 334.752
+    },
+    {
+     "contract": "TA2701.CZC",
+     "action": "open",
+     "quantity_change": 10.0,
+     "price": 5958.0,
+     "fee": 152.16
+    },
+    {
+     "contract": "UR2701.CZC",
+     "action": "close",
+     "quantity_change": 12.0,
+     "price": 1708.0,
+     "fee": 209.05919999999998
+    },
+    {
+     "contract": "V2701.DCE",
+     "action": "open",
+     "quantity_change": -22.0,
+     "price": 5004.0,
+     "fee": 244.37599999999998
+    },
+    {
+     "contract": "ZN2701.SHF",
+     "action": "close",
+     "quantity_change": 3.0,
+     "price": 23805.0,
+     "fee": 152.73
+    }
+   ],
+   "positions": {
+    "A2701.DCE": -71.0,
+    "AD2702.SHF": 12.0,
+    "AG2702.SHF": -18.0,
+    "AL2702.SHF": 7.0,
+    "AO2702.SHF": 9.0,
+    "AP2705.CZC": 110.0,
+    "AU2702.SHF": -3.0,
+    "B2701.DCE": -154.0,
+    "BC2701.INE": -1.0,
+    "BR2702.SHF": -63.0,
+    "BU2702.SHF": 94.0,
+    "BZ2701.DCE": 16.0,
+    "C2703.DCE": -84.0,
+    "CF2701.CZC": -16.0,
+    "CJ2705.CZC": -162.0,
+    "CS2701.DCE": -169.0,
+    "CU2701.SHF": 8.0,
+    "CY2703.CZC": -45.0,
+    "EB2701.DCE": 51.0,
+    "EC2701.INE": 39.0,
+    "EG2701.DCE": 114.0,
+    "FG2701.CZC": 248.0,
+    "FU2701.SHF": 160.0,
+    "HC2705.SHF": -81.0,
+    "I2705.DCE": 13.0,
+    "J2701.DCE": 26.0,
+    "JD2701.DCE": 151.0,
+    "JM2701.DCE": 64.0,
+    "L2701.DCE": 115.0,
+    "LC2705.GFE": -37.0,
+    "LH2703.DCE": -40.0,
+    "LU2702.INE": 55.0,
+    "M2701.DCE": -177.0,
+    "MA2701.CZC": 153.0,
+    "NI2701.SHF": -12.0,
+    "NR2702.INE": -36.0,
+    "OI2701.CZC": 29.0,
+    "OP2702.SHF": -27.0,
+    "P2705.DCE": -72.0,
+    "PB2701.SHF": -1.0,
+    "PD2702.GFE": -9.0,
+    "PF2702.CZC": 38.0,
+    "PG2701.DCE": 11.0,
+    "PK2703.CZC": 2.0,
+    "PL2702.CZC": 24.0,
+    "PP2701.DCE": 104.0,
+    "PR2701.CZC": 28.0,
+    "PS2701.GFE": 11.0,
+    "PT2702.GFE": -8.0,
+    "PX2701.CZC": -134.0,
+    "RB2705.SHF": 53.0,
+    "RM2703.CZC": 122.0,
+    "RU2705.SHF": -26.0,
+    "SA2701.CZC": -112.0,
+    "SC2701.INE": -6.0,
+    "SF2703.CZC": 109.0,
+    "SH2701.CZC": 93.0,
+    "SI2701.GFE": -25.0,
+    "SM2703.CZC": -10.0,
+    "SN2701.SHF": 6.0,
+    "SP2703.SHF": 40.0,
+    "SR2701.CZC": -31.0,
+    "SS2701.SHF": -62.0,
+    "TA2701.CZC": 10.0,
+    "UR2701.CZC": -141.0,
+    "V2701.DCE": -26.0,
+    "Y2705.DCE": -40.0,
+    "ZN2701.SHF": -7.0
+   },
+   "fees": 15735.56387,
+   "pnl": -58134.999999993815,
+   "nav": 100693838.12932001,
+   "unit_nav": 1.0069383812932,
+   "daily_return": -0.0007330777371837849,
+   "margin_ratio": 0.25529257626455315,
+   "gross_ratio": 2.1776342433028355,
+   "pnl_residual": -6.83940015733242e-10
+  }
+ ],
+ "dry_runs": [
+  {
+   "trade_date": "2026-12-08",
+   "target_status": "valid",
+   "target_missing": null,
+   "target_csv_sha256": "6bba0a84f13d770d074711cb5e09215034453c7e071ccaed8d9fe56b52390901",
+   "target_available_at": "2026-12-08T08:30:38.649047+08:00",
+   "signal_date": "2026-12-07",
+   "execution_prices": {
+    "A2701.DCE": 5185.0,
+    "AD2702.SHF": 19790.0,
+    "AG2702.SHF": 10802.0,
+    "AL2702.SHF": 19990.0,
+    "AO2702.SHF": 2592.0,
+    "AP2705.CZC": 4921.0,
+    "AU2702.SHF": 811.04,
+    "B2701.DCE": 3861.0,
+    "BC2701.INE": 84690.0,
+    "BR2702.SHF": 15940.0,
+    "BU2702.SHF": 4128.0,
+    "BZ2701.DCE": 7454.0,
+    "C2701.DCE": 2139.0,
+    "C2703.DCE": 2140.0,
+    "CF2701.CZC": 15510.0,
+    "CJ2705.CZC": 5495.0,
+    "CS2701.DCE": 2406.0,
+    "CU2701.SHF": 94610.0,
+    "CY2703.CZC": 20785.0,
+    "EB2701.DCE": 8594.0,
+    "EC2701.INE": 3227.5,
+    "EG2701.DCE": 5212.0,
+    "FG2701.CZC": 859.0,
+    "FU2701.SHF": 3837.0,
+    "HC2705.SHF": 3162.0,
+    "I2705.DCE": 639.0,
+    "J2701.DCE": 2179.5,
+    "JD2701.DCE": 3070.0,
+    "JM2701.DCE": 1493.0,
+    "L2701.DCE": 8715.0,
+    "LC2705.GFE": 83620.0,
+    "LH2703.DCE": 9050.0,
+    "LU2702.INE": 4649.0,
+    "M2701.DCE": 3161.0,
+    "MA2701.CZC": 3399.0,
+    "NI2701.SHF": 116360.0,
+    "NR2702.INE": 17160.0,
+    "OI2701.CZC": 10060.0,
+    "OP2702.SHF": 3596.0,
+    "P2705.DCE": 8753.0,
+    "PB2701.SHF": 15455.0,
+    "PD2702.GFE": 230.3,
+    "PF2701.CZC": 7720.0,
+    "PF2702.CZC": 7564.0,
+    "PG2701.DCE": 5789.0,
+    "PK2703.CZC": 7598.0,
+    "PL2702.CZC": 8632.0,
+    "PP2701.DCE": 9249.0,
+    "PR2701.CZC": 7838.0,
+    "PS2701.GFE": 32165.0,
+    "PT2702.GFE": 339.1,
+    "PX2701.CZC": 8034.0,
+    "RB2705.SHF": 3024.0,
+    "RM2703.CZC": 2247.0,
+    "RU2705.SHF": 20010.0,
+    "SA2701.CZC": 969.0,
+    "SC2701.INE": 583.0,
+    "SF2703.CZC": 5754.0,
+    "SH2701.CZC": 1596.0,
+    "SI2701.GFE": 8330.0,
+    "SM2703.CZC": 5796.0,
+    "SN2701.SHF": 320300.0,
+    "SP2703.SHF": 4516.0,
+    "SR2701.CZC": 5120.0,
+    "SS2701.SHF": 13670.0,
+    "TA2701.CZC": 5958.0,
+    "UR2701.CZC": 1708.0,
+    "V2701.DCE": 5004.0,
+    "Y2705.DCE": 8267.0,
+    "ZN2701.SHF": 23805.0
+   },
+   "untradable": {},
+   "new_contracts": [
+    "C2703.DCE",
+    "PF2702.CZC"
+   ],
+   "trades": [
+    {
+     "contract": "AD2702.SHF",
+     "action": "close",
+     "quantity_change": -1.0,
+     "price": 19790.0,
+     "fee": 90.0445
+    },
+    {
+     "contract": "AL2702.SHF",
+     "action": "close",
+     "quantity_change": -1.0,
+     "price": 19990.0,
+     "fee": 43.279999999999994
+    },
+    {
+     "contract": "AO2702.SHF",
+     "action": "close",
+     "quantity_change": -4.0,
+     "price": 2592.0,
+     "fee": 105.7536
+    },
+    {
+     "contract": "B2701.DCE",
+     "action": "open",
+     "quantity_change": -5.0,
+     "price": 3861.0,
+     "fee": 82.72
+    },
+    {
+     "contract": "BC2701.INE",
+     "action": "close",
+     "quantity_change": 3.0,
+     "price": 84690.0,
+     "fee": 522.11385
+    },
+    {
+     "contract": "BR2702.SHF",
+     "action": "open",
+     "quantity_change": -8.0,
+     "price": 15940.0,
+     "fee": 269.0672
+    },
+    {
+     "contract": "BU2702.SHF",
+     "action": "open",
+     "quantity_change": 4.0,
+     "price": 4128.0,
+     "fee": 75.1296
+    },
+    {
+     "contract": "BZ2701.DCE",
+     "action": "open",
+     "quantity_change": 4.0,
+     "price": 7454.0,
+     "fee": 370.99199999999996
+    },
+    {
+     "contract": "C2701.DCE",
+     "action": "close",
+     "quantity_change": 2.0,
+     "price": 2139.0,
+     "fee": 19.752
+    },
+    {
+     "contract": "C2701.DCE",
+     "action": "close",
+     "quantity_change": 10.0,
+     "price": 2139.0,
+     "fee": 98.75999999999999
+    },
+    {
+     "contract": "C2701.DCE",
+     "action": "close",
+     "quantity_change": 63.0,
+     "price": 2139.0,
+     "fee": 622.1879999999999
+    },
+    {
+     "contract": "C2701.DCE",
+     "action": "close",
+     "quantity_change": 1.0,
+     "price": 2139.0,
+     "fee": 9.876
+    },
+    {
+     "contract": "C2701.DCE",
+     "action": "close",
+     "quantity_change": 8.0,
+     "price": 2139.0,
+     "fee": 79.008
+    },
+    {
+     "contract": "C2703.DCE",
+     "action": "open",
+     "quantity_change": -84.0,
+     "price": 2140.0,
+     "fee": 829.9200000000001
+    },
+    {
+     "contract": "CF2701.CZC",
+     "action": "open",
+     "quantity_change": -3.0,
+     "price": 15510.0,
+     "fee": 107.25
+    },
+    {
+     "contract": "CJ2705.CZC",
+     "action": "open",
+     "quantity_change": -50.0,
+     "price": 5495.0,
+     "fee": 714.5
+    },
+    {
+     "contract": "CS2701.DCE",
+     "action": "open",
+     "quantity_change": -7.0,
+     "price": 2406.0,
+     "fee": 78.918
+    },
+    {
+     "contract": "CY2703.CZC",
+     "action": "close",
+     "quantity_change": 3.0,
+     "price": 20785.0,
+     "fee": 128.01000000000002
+    },
+    {
+     "contract": "EB2701.DCE",
+     "action": "open",
+     "quantity_change": 27.0,
+     "price": 8594.0,
+     "fee": 493.77599999999995
+    },
+    {
+     "contract": "EC2701.INE",
+     "action": "open",
+     "quantity_change": 1.0,
+     "price": 3227.5,
+     "fee": 171.0575
+    },
+    {
+     "contract": "EG2701.DCE",
+     "action": "close",
+     "quantity_change": -3.0,
+     "price": 5212.0,
+     "fee": 72.444
+    },
+    {
+     "contract": "FG2701.CZC",
+     "action": "open",
+     "quantity_change": 9.0,
+     "price": 859.0,
+     "fee": 81.648
+    },
+    {
+     "contract": "FU2701.SHF",
+     "action": "open",
+     "quantity_change": 8.0,
+     "price": 3837.0,
+     "fee": 139.6668
+    },
+    {
+     "contract": "HC2705.SHF",
+     "action": "open",
+     "quantity_change": -18.0,
+     "price": 3162.0,
+     "fee": 290.2716
+    },
+    {
+     "contract": "I2705.DCE",
+     "action": "close",
+     "quantity_change": -20.0,
+     "price": 639.0,
+     "fee": 651.78
+    },
+    {
+     "contract": "J2701.DCE",
+     "action": "open",
+     "quantity_change": 1.0,
+     "price": 2179.5,
+     "fee": 111.15450000000001
+    },
+    {
+     "contract": "JD2701.DCE",
+     "action": "open",
+     "quantity_change": 1.0,
+     "price": 3070.0,
+     "fee": 17.345499999999998
+    },
+    {
+     "contract": "JM2701.DCE",
+     "action": "close",
+     "quantity_change": -1.0,
+     "price": 1493.0,
+     "fee": 45.6858
+    },
+    {
+     "contract": "L2701.DCE",
+     "action": "open",
+     "quantity_change": 1.0,
+     "price": 8715.0,
+     "fee": 18.53
+    },
+    {
+     "contract": "LC2705.GFE",
+     "action": "open",
+     "quantity_change": -4.0,
+     "price": 83620.0,
+     "fee": 163.22624
+    },
+    {
+     "contract": "LH2703.DCE",
+     "action": "close",
+     "quantity_change": 2.0,
+     "price": 9050.0,
+     "fee": 147.696
+    },
+    {
+     "contract": "LU2702.INE",
+     "action": "open",
+     "quantity_change": 29.0,
+     "price": 4649.0,
+     "fee": 554.11431
+    },
+    {
+     "contract": "M2701.DCE",
+     "action": "open",
+     "quantity_change": -6.0,
+     "price": 3161.0,
+     "fee": 85.76400000000001
+    },
+    {
+     "contract": "MA2701.CZC",
+     "action": "close",
+     "quantity_change": -2.0,
+     "price": 3399.0,
+     "fee": 34.6698
+    },
+    {
+     "contract": "OI2701.CZC",
+     "action": "close",
+     "quantity_change": -2.0,
+     "price": 10060.0,
+     "fee": 84.88000000000001
+    },
+    {
+     "contract": "OP2702.SHF",
+     "action": "close",
+     "quantity_change": 12.0,
+     "price": 3596.0,
+     "fee": 728.40576
+    },
+    {
+     "contract": "P2705.DCE",
+     "action": "open",
+     "quantity_change": -1.0,
+     "price": 8753.0,
+     "fee": 37.762
+    },
+    {
+     "contract": "PB2701.SHF",
+     "action": "close",
+     "quantity_change": -2.0,
+     "price": 15455.0,
+     "fee": 68.6202
+    },
+    {
+     "contract": "PB2701.SHF",
+     "action": "close",
+     "quantity_change": -2.0,
+     "price": 15455.0,
+     "fee": 68.6202
+    },
+    {
+     "contract": "PB2701.SHF",
+     "action": "open",
+     "quantity_change": -1.0,
+     "price": 15455.0,
+     "fee": 34.3101
+    },
+    {
+     "contract": "PD2702.GFE",
+     "action": "close",
+     "quantity_change": 1.0,
+     "price": 230.3,
+     "fee": 117.453
+    },
+    {
+     "contract": "PD2702.GFE",
+     "action": "close",
+     "quantity_change": 3.0,
+     "price": 230.3,
+     "fee": 352.35900000000004
+    },
+    {
+     "contract": "PD2702.GFE",
+     "action": "close",
+     "quantity_change": 2.0,
+     "price": 230.3,
+     "fee": 234.906
+    },
+    {
+     "contract": "PF2701.CZC",
+     "action": "close",
+     "quantity_change": -1.0,
+     "price": 7720.0,
+     "fee": 17.64
+    },
+    {
+     "contract": "PF2701.CZC",
+     "action": "close",
+     "quantity_change": -11.0,
+     "price": 7720.0,
+     "fee": 194.04
+    },
+    {
+     "contract": "PF2701.CZC",
+     "action": "close",
+     "quantity_change": -9.0,
+     "price": 7720.0,
+     "fee": 158.76000000000002
+    },
+    {
+     "contract": "PF2701.CZC",
+     "action": "close",
+     "quantity_change": -9.0,
+     "price": 7720.0,
+     "fee": 158.76000000000002
+    },
+    {
+     "contract": "PF2701.CZC",
+     "action": "close",
+     "quantity_change": -11.0,
+     "price": 7720.0,
+     "fee": 194.04
+    },
+    {
+     "contract": "PF2702.CZC",
+     "action": "open",
+     "quantity_change": 38.0,
+     "price": 7564.0,
+     "fee": 658.464
+    },
+    {
+     "contract": "PG2701.DCE",
+     "action": "close",
+     "quantity_change": -4.0,
+     "price": 5789.0,
+     "fee": 211.648
+    },
+    {
+     "contract": "PK2703.CZC",
+     "action": "close",
+     "quantity_change": -1.0,
+     "price": 7598.0,
+     "fee": 17.396
+    },
+    {
+     "contract": "PL2702.CZC",
+     "action": "close",
+     "quantity_change": -1.0,
+     "price": 8632.0,
+     "fee": 72.356
+    },
+    {
+     "contract": "PR2701.CZC",
+     "action": "open",
+     "quantity_change": 3.0,
+     "price": 7838.0,
+     "fee": 160.48305
+    },
+    {
+     "contract": "PS2701.GFE",
+     "action": "open",
+     "quantity_change": 6.0,
+     "price": 32165.0,
+     "fee": 295.2747
+    },
+    {
+     "contract": "PT2702.GFE",
+     "action": "open",
+     "quantity_change": -2.0,
+     "price": 339.1,
+     "fee": 345.88199999999995
+    },
+    {
+     "contract": "PX2701.CZC",
+     "action": "close",
+     "quantity_change": 2.0,
+     "price": 8034.0,
+     "fee": 40.973400000000005
+    },
+    {
+     "contract": "RB2705.SHF",
+     "action": "open",
+     "quantity_change": 6.0,
+     "price": 3024.0,
+     "fee": 92.53439999999999
+    },
+    {
+     "contract": "RM2703.CZC",
+     "action": "close",
+     "quantity_change": -25.0,
+     "price": 2247.0,
+     "fee": 265.95
+    },
+    {
+     "contract": "RU2705.SHF",
+     "action": "open",
+     "quantity_change": -1.0,
+     "price": 20010.0,
+     "fee": 83.34
+    },
+    {
+     "contract": "SA2701.CZC",
+     "action": "open",
+     "quantity_change": -88.0,
+     "price": 969.0,
+     "fee": 869.7743999999999
+    },
+    {
+     "contract": "SC2701.INE",
+     "action": "close",
+     "quantity_change": 2.0,
+     "price": 583.0,
+     "fee": 510.4
+    },
+    {
+     "contract": "SF2703.CZC",
+     "action": "close",
+     "quantity_change": -18.0,
+     "price": 5754.0,
+     "fee": 246.74399999999997
+    },
+    {
+     "contract": "SH2701.CZC",
+     "action": "close",
+     "quantity_change": -2.0,
+     "price": 1596.0,
+     "fee": 48.8376
+    },
+    {
+     "contract": "SI2701.GFE",
+     "action": "open",
+     "quantity_change": -5.0,
+     "price": 8330.0,
+     "fee": 106.2075
+    },
+    {
+     "contract": "SN2701.SHF",
+     "action": "close",
+     "quantity_change": -2.0,
+     "price": 320300.0,
+     "fee": 262.84000000000003
+    },
+    {
+     "contract": "SP2703.SHF",
+     "action": "close",
+     "quantity_change": -3.0,
+     "price": 4516.0,
+     "fee": 57.17256
+    },
+    {
+     "contract": "SR2701.CZC",
+     "action": "close",
+     "quantity_change": 1.0,
+     "price": 5120.0,
+     "fee": 22.68
+    },
+    {
+     "contract": "SR2701.CZC",
+     "action": "close",
+     "quantity_change": 11.0,
+     "price": 5120.0,
+     "fee": 249.48
+    },
+    {
+     "contract": "SR2701.CZC",
+     "action": "close",
+     "quantity_change": 7.0,
+     "price": 5120.0,
+     "fee": 158.76000000000002
+    },
+    {
+     "contract": "SS2701.SHF",
+     "action": "open",
+     "quantity_change": -3.0,
+     "price": 13670.0,
+     "fee": 88.61999999999999
+    },
+    {
+     "contract": "TA2701.CZC",
+     "action": "close",
+     "quantity_change": 22.0,
+     "price": 5958.0,
+     "fee": 334.752
+    },
+    {
+     "contract": "TA2701.CZC",
+     "action": "open",
+     "quantity_change": 10.0,
+     "price": 5958.0,
+     "fee": 152.16
+    },
+    {
+     "contract": "UR2701.CZC",
+     "action": "close",
+     "quantity_change": 12.0,
+     "price": 1708.0,
+     "fee": 209.05919999999998
+    },
+    {
+     "contract": "V2701.DCE",
+     "action": "open",
+     "quantity_change": -22.0,
+     "price": 5004.0,
+     "fee": 244.37599999999998
+    },
+    {
+     "contract": "ZN2701.SHF",
+     "action": "close",
+     "quantity_change": 3.0,
+     "price": 23805.0,
+     "fee": 152.73
+    }
+   ],
+   "positions": {
+    "A2701.DCE": -71.0,
+    "AD2702.SHF": 12.0,
+    "AG2702.SHF": -18.0,
+    "AL2702.SHF": 7.0,
+    "AO2702.SHF": 9.0,
+    "AP2705.CZC": 110.0,
+    "AU2702.SHF": -3.0,
+    "B2701.DCE": -154.0,
+    "BC2701.INE": -1.0,
+    "BR2702.SHF": -63.0,
+    "BU2702.SHF": 94.0,
+    "BZ2701.DCE": 16.0,
+    "C2703.DCE": -84.0,
+    "CF2701.CZC": -16.0,
+    "CJ2705.CZC": -162.0,
+    "CS2701.DCE": -169.0,
+    "CU2701.SHF": 8.0,
+    "CY2703.CZC": -45.0,
+    "EB2701.DCE": 51.0,
+    "EC2701.INE": 39.0,
+    "EG2701.DCE": 114.0,
+    "FG2701.CZC": 248.0,
+    "FU2701.SHF": 160.0,
+    "HC2705.SHF": -81.0,
+    "I2705.DCE": 13.0,
+    "J2701.DCE": 26.0,
+    "JD2701.DCE": 151.0,
+    "JM2701.DCE": 64.0,
+    "L2701.DCE": 115.0,
+    "LC2705.GFE": -37.0,
+    "LH2703.DCE": -40.0,
+    "LU2702.INE": 55.0,
+    "M2701.DCE": -177.0,
+    "MA2701.CZC": 153.0,
+    "NI2701.SHF": -12.0,
+    "NR2702.INE": -36.0,
+    "OI2701.CZC": 29.0,
+    "OP2702.SHF": -27.0,
+    "P2705.DCE": -72.0,
+    "PB2701.SHF": -1.0,
+    "PD2702.GFE": -9.0,
+    "PF2702.CZC": 38.0,
+    "PG2701.DCE": 11.0,
+    "PK2703.CZC": 2.0,
+    "PL2702.CZC": 24.0,
+    "PP2701.DCE": 104.0,
+    "PR2701.CZC": 28.0,
+    "PS2701.GFE": 11.0,
+    "PT2702.GFE": -8.0,
+    "PX2701.CZC": -134.0,
+    "RB2705.SHF": 53.0,
+    "RM2703.CZC": 122.0,
+    "RU2705.SHF": -26.0,
+    "SA2701.CZC": -112.0,
+    "SC2701.INE": -6.0,
+    "SF2703.CZC": 109.0,
+    "SH2701.CZC": 93.0,
+    "SI2701.GFE": -25.0,
+    "SM2703.CZC": -10.0,
+    "SN2701.SHF": 6.0,
+    "SP2703.SHF": 40.0,
+    "SR2701.CZC": -31.0,
+    "SS2701.SHF": -62.0,
+    "TA2701.CZC": 10.0,
+    "UR2701.CZC": -141.0,
+    "V2701.DCE": -26.0,
+    "Y2705.DCE": -40.0,
+    "ZN2701.SHF": -7.0
+   },
+   "fees": 15735.56387,
+   "pnl": -58134.999999993815,
+   "nav": 100693838.12932001,
+   "unit_nav": 1.0069383812932,
+   "daily_return": -0.0007330777371837849,
+   "margin_ratio": 0.25529257626455315,
+   "gross_ratio": 2.1776342433028355
+  }
+ ],
+ "alerts": [],
+ "spec_table_sha256": "2f1d9f11942bf3de42e6eb7c2c3cd6ea4cd114b5f676166cc439b4f4a51f42e9",
+ "engine_sha256": "e30cb3ebac3a33fcd557c8b223a9abdccc1d49f54fdc63d7a26e5f1ffd3c963b",
+ "status": "PASS",
+ "finished_at": "2026-12-08T21:10:02.373395+08:00"
+}

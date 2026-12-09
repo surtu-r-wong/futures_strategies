@@ -1,0 +1,67 @@
+{
+  "phase": "prepare",
+  "at": "2026-12-09T09:22:47.130826+08:00",
+  "shadow": [
+    {
+      "day": "2026-11-23",
+      "status": "PASS",
+      "nightly_at": "2026-11-23T21:10:02.563460+08:00",
+      "accepted_at": "2026-11-23T23:55:03.073512+08:00",
+      "checks": 12,
+      "target_status": "valid",
+      "unit_nav": 0.9998337959894,
+      "verdict_sha256": "52487aa95e00b3cbe76125d203001f63f34d38d418f1a097aa7cb2d7d9fd17dc",
+      "acceptance_sha256": "db53e7180d22b88e302c7d88f97ae86a9e4475dd58ff103fb3df26bccdd44804"
+    },
+    {
+      "day": "2026-11-25",
+      "status": "PASS",
+      "nightly_at": "2026-11-25T21:10:02.630309+08:00",
+      "accepted_at": "2026-11-25T23:55:02.738883+08:00",
+      "checks": 12,
+      "target_status": "valid",
+      "unit_nav": 1.0023526639891,
+      "verdict_sha256": "960919cfe668313d748fa22f8243350541df5c7f34b55ee4f61afd8377f7ecf4",
+      "acceptance_sha256": "eff8f6f3a1c44dec23b1a1ab02332b3155f1b09be470c91e34ee671a7030e4ac"
+    },
+    {
+      "day": "2026-11-26",
+      "status": "PASS",
+      "nightly_at": "2026-11-26T21:10:01.974182+08:00",
+      "accepted_at": "2026-11-26T23:55:03.614258+08:00",
+      "checks": 12,
+      "target_status": "valid",
+      "unit_nav": 1.0170144946150002,
+      "verdict_sha256": "26019ee7bc3c24b716f4980226b740544c5a02312a28dccae55e741634ba2e1e",
+      "acceptance_sha256": "8c645e8b4b8b5d735b2061fa0dfbc70ddb6de8ef1c14f0f8c41bea5d9c0bceac"
+    },
+    {
+      "day": "2026-12-07",
+      "status": "PASS",
+      "nightly_at": "2026-12-07T21:10:01.998777+08:00",
+      "accepted_at": "2026-12-07T23:55:01.972258+08:00",
+      "checks": 12,
+      "target_status": "valid",
+      "unit_nav": 1.0076770869319,
+      "verdict_sha256": "48f40de01cbbf494dad131537b4f681cc0cfb4668b5a4c4f310829364274b772",
+      "acceptance_sha256": "670ffbae93629d14b147ca2141135a4a3af2a44373255c8ecd2a9e6a290a22a1"
+    },
+    {
+      "day": "2026-12-08",
+      "status": "PASS",
+      "nightly_at": "2026-12-08T21:10:02.373395+08:00",
+      "accepted_at": "2026-12-08T23:55:01.190196+08:00",
+      "checks": 12,
+      "target_status": "valid",
+      "unit_nav": 1.0069383812932,
+      "verdict_sha256": "0cb1d1998af9b80d770c2645fe2d0bd64db07986f01432d9421a8284452ac7eb",
+      "acceptance_sha256": "5279ca243374172955dc77c09d5faf01810333b9efc2bf269f9f8f15583a477f"
+    }
+  ],
+  "first_date": "2026-12-10",
+  "account": "m02-futures-observation-v2",
+  "config_sha256": "d8b94f05c7e6461b0674a45673e1c52216f748a6383f0f25f0d92b02f04fc7ef",
+  "calendar_sha256": "ea652beada321bcb8b38c64b9d8f99d80b3d43e4579f0096965e39301d51099b",
+  "prepared_store_sha256": "639321f00d80ec1e340eb91b3eb51daa7e6d65f95c5b6b126d4728438ebff37b",
+  "genesis_sha256": "06f1495bc261787992b8c0f0518df718f59f9a54c81185e65ddcad487e764162"
+}

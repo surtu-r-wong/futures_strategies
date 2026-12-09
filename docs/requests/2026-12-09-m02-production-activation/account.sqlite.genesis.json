@@ -1,0 +1,48 @@
+{
+ "account_id": "m02-futures-observation-v2",
+ "account_version": "m02-futures-observation-v2",
+ "initial_at": "2026-12-09T09:22:47.110182+08:00",
+ "config_hash": "d8b94f05c7e6461b0674a45673e1c52216f748a6383f0f25f0d92b02f04fc7ef",
+ "calendar_sha256": "ea652beada321bcb8b38c64b9d8f99d80b3d43e4579f0096965e39301d51099b",
+ "engine_hash": "e30cb3ebac3a33fcd557c8b223a9abdccc1d49f54fdc63d7a26e5f1ffd3c963b",
+ "source_version": "citic027_r150_t1::m02-v2::c59b6eb430d9ee1d",
+ "release": {
+  "path": "/home/elfbob/jobs/m02-futures-v2/releases/20261029T1010-c71be792",
+  "commit": "c71be792701a37cf457f006c1735ba4b17bf3484"
+ },
+ "spec_table_sha256": "2f1d9f11942bf3de42e6eb7c2c3cd6ea4cd114b5f676166cc439b4f4a51f42e9",
+ "gates": {
+  "G1_anti_backfill": {
+   "pass": true,
+   "now": "2026-12-09T09:22:47.108873+08:00",
+   "first_start_at": "2026-12-09T15:00:00+08:00",
+   "rule": "initial_at (real clock) <= first interval start_at"
+  },
+  "G2_session_order": {
+   "pass": true,
+   "next_interval": {
+    "end_at": "2026-12-10T15:00:00+08:00",
+    "execution_at": "2026-12-10T09:30:00+08:00",
+    "signal_date": "2026-12-09",
+    "start_at": "2026-12-09T15:00:00+08:00",
+    "trade_date": "2026-12-10"
+   },
+   "skip_probe": "next complete calendar interval required; no missing-day skip"
+  },
+  "G3_identity": {
+   "pass": true,
+   "config": true,
+   "calendar": true,
+   "engine": true
+  },
+  "G4_target_window": {
+   "pass": true,
+   "signal_date": "2026-12-09",
+   "window": [
+    "2026-12-09T15:00:00+08:00",
+    "2026-12-10T09:30:00+08:00"
+   ]
+  }
+ },
+ "all_pass": true
+}
